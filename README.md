@@ -1,5 +1,7 @@
 # Youth housing accessibility in Czechia
 
+**[Read the paper (PDF): Shared Housing and Rental Affordability](Zasadil_2026_Shared_Housing_and_Rental_Affordability.pdf)**
+
 Python research code and results on rental affordability among young employees in 13 Czech regional capitals. The study examines rent savings from sharing and derives bounds on accessibility gains from published earnings quantiles.
 
 ## Installation and tests
