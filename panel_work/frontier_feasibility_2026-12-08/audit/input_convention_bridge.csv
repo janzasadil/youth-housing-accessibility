@@ -1,0 +1,6 @@
+﻿p,canonical_fixture_net,manuscript_displayed_net,difference,fixture_tolerance,annual_tolerance
+10,10412657/500,20825,0.314,±1 net CZK,"±0.5 gross CZK, transformed"
+25,13062397/500,26125,-0.206,±1 net CZK,"±0.5 gross CZK, transformed"
+50,6438994799999999/200000000000,32195,-0.026000000005,±1 net CZK,"±0.5 gross CZK, transformed"
+75,19917957/500,39836,-0.086,±1 net CZK,"±0.5 gross CZK, transformed"
+90,25165323/500,50331,-0.354,±1 net CZK,"±0.5 gross CZK, transformed"

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.deps/
+.venv/
+*.egg-info/
+data/raw/
+panel_work/raw/
+tmp/
+*.zip
+kernel_test_toy.json
+*.png
+*.md
+!README.md

@@ -1,0 +1,19 @@
+{
+  "direct_frontier_steps": 37984,
+  "complete_inverse_frontier": 30641,
+  "joint_area_targets": 21320,
+  "complete_joint_area_frontier": 21682,
+  "target_rows": 21320,
+  "area_rows": 21320,
+  "independent_cost_breakpoint_checks": 1940,
+  "cities": 13,
+  "thresholds": 41,
+  "models": [
+    "manuscript_v3",
+    "annual_aggregate",
+    "annual_subgroup",
+    "annual_combined"
+  ],
+  "frontiers_sharp_conditional_on_maintained_sets": true,
+  "market_area_domain_verified": false
+}

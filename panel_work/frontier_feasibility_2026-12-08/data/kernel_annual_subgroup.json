@@ -1,0 +1,5366 @@
+{
+  "inputs": {
+    "aggregate": [],
+    "groups": [
+      [
+        [
+          "1/10",
+          "105317790711/5000000",
+          "105321460711/5000000"
+        ],
+        [
+          "1/4",
+          "3409874207424999/125000000000",
+          "6819931914849999/250000000000"
+        ],
+        [
+          "1/2",
+          "3347434135819999/100000000000",
+          "8368768839549999/250000000000"
+        ],
+        [
+          "3/4",
+          "103892930097/2500000",
+          "103894765097/2500000"
+        ],
+        [
+          "9/10",
+          "13249906090049999/250000000000",
+          "5300035836019999/100000000000"
+        ]
+      ],
+      [
+        [
+          "1/10",
+          "102556614831/5000000",
+          "102560284831/5000000"
+        ],
+        [
+          "1/4",
+          "62391264311/2500000",
+          "62393099311/2500000"
+        ],
+        [
+          "1/2",
+          "15160213920799999/500000000000",
+          "18950726151/625000"
+        ],
+        [
+          "3/4",
+          "46555813257/1250000",
+          "9311346151400001/250000000000"
+        ],
+        [
+          "9/10",
+          "23086870357099997/500000000000",
+          "4617447471419999/100000000000"
+        ]
+      ]
+    ],
+    "weights": [
+      [
+        "906835/1519626",
+        "4534177/7598130"
+      ],
+      [
+        "3063953/7598130",
+        "612791/1519626"
+      ]
+    ],
+    "lp_sha256": "8a76473adcb9dc616cdeb66fd888df02d16fc3804c463a9d15048689d600d5b4"
+  },
+  "bounds": [
+    {
+      "s_cell": 0,
+      "a_cell": 1,
+      "lower_exact": "0",
+      "upper_exact": "1/10"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 1,
+      "lower_exact": "0",
+      "upper_exact": "1/10"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 2,
+      "lower_exact": "0",
+      "upper_exact": "1/10"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 2,
+      "lower_exact": "0",
+      "upper_exact": "1/10"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 3,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 3,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 3,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 3,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 4,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 4,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 4,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 4,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 5,
+      "lower_exact": "3063953/75981300",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 5,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 5,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 5,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 5,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 5,
+      "lower_exact": "0",
+      "upper_exact": "3652043/30392520"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 6,
+      "lower_exact": "3063953/75981300",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 6,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 6,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 6,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 6,
+      "lower_exact": "0",
+      "upper_exact": "325175/2026168"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 6,
+      "lower_exact": "0",
+      "upper_exact": "3652043/30392520"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 7,
+      "lower_exact": "3063953/75981300",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 7,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 7,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 7,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 7,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 7,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 7,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 7,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 8,
+      "lower_exact": "3063953/75981300",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 8,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 8,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 8,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 8,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 8,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 8,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 8,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 9,
+      "lower_exact": "1/10",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 9,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 9,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 9,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 9,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 9,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 9,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 9,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 9,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 9,
+      "lower_exact": "0",
+      "upper_exact": "3/20"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 10,
+      "lower_exact": "1/10",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 10,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 10,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 10,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 10,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 10,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 10,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 10,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 10,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 10,
+      "lower_exact": "0",
+      "upper_exact": "3/20"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 11,
+      "lower_exact": "1/10",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 11,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 12,
+      "lower_exact": "1/10",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 12,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 13,
+      "lower_exact": "8129373/50654200",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 13,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 13,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 13,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 14,
+      "lower_exact": "8129373/50654200",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 14,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 14,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "7622833/30392520"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 14,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 15,
+      "lower_exact": "8129373/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 15,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 15,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 15,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 16,
+      "lower_exact": "8129373/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 16,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 16,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 16,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 17,
+      "lower_exact": "1/4",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 17,
+      "lower_exact": "3/20",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 17,
+      "lower_exact": "3/20",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 17,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 17,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 17,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 17,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 17,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 18,
+      "lower_exact": "1/4",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 18,
+      "lower_exact": "3/20",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 18,
+      "lower_exact": "3/20",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 18,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 18,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 18,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 18,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 18,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 19,
+      "lower_exact": "1/4",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 19,
+      "lower_exact": "3/20",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 19,
+      "lower_exact": "3/20",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 19,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 19,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 19,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 19,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 19,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 20,
+      "lower_exact": "1/4",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 20,
+      "lower_exact": "3/20",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 20,
+      "lower_exact": "3/20",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 20,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 20,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 20,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 20,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 20,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 21,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 21,
+      "lower_exact": "7622831/30392520",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 21,
+      "lower_exact": "7622831/30392520",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 21,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 21,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 21,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 21,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 21,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 21,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 21,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 21,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 21,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 22,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 22,
+      "lower_exact": "7622831/30392520",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 22,
+      "lower_exact": "7622831/30392520",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 22,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 22,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "3652043/6078504"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 22,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 22,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 22,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 22,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 22,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 22,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "15220963/30392520"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "2132417/6078504"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 22,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 23,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 23,
+      "lower_exact": "7622831/30392520",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 23,
+      "lower_exact": "7622831/30392520",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 23,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 23,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 23,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 23,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 23,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 23,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 23,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 23,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 23,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 24,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 24,
+      "lower_exact": "7622831/30392520",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 24,
+      "lower_exact": "7622831/30392520",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 24,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 24,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 24,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 24,
+      "lower_exact": "3615287/18995325",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 24,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 24,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 24,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 24,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 24,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 25,
+      "lower_exact": "1/2",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 25,
+      "lower_exact": "2/5",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 25,
+      "lower_exact": "2/5",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 25,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 25,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 25,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 25,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 25,
+      "lower_exact": "1/4",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 25,
+      "lower_exact": "1/4",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 25,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 25,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 25,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 25,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 25,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 25,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 25,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 26,
+      "lower_exact": "1/2",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 26,
+      "lower_exact": "2/5",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 26,
+      "lower_exact": "2/5",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 26,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 26,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 26,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 26,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 26,
+      "lower_exact": "1/4",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 26,
+      "lower_exact": "1/4",
+      "upper_exact": "26961011/37990650"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 26,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 26,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 26,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 26,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 26,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 26,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 26,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 27,
+      "lower_exact": "1/2",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 27,
+      "lower_exact": "2/5",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 27,
+      "lower_exact": "2/5",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 27,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 27,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 27,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 27,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 27,
+      "lower_exact": "1/4",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 27,
+      "lower_exact": "1/4",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 27,
+      "lower_exact": "1/4",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 27,
+      "lower_exact": "1/4",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 27,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 27,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 27,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 27,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 27,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 28,
+      "lower_exact": "1/2",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 28,
+      "lower_exact": "2/5",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 28,
+      "lower_exact": "2/5",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 28,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 28,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 28,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 28,
+      "lower_exact": "687909/2026168",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 28,
+      "lower_exact": "1/4",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 28,
+      "lower_exact": "1/4",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 28,
+      "lower_exact": "1/4",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 28,
+      "lower_exact": "1/4",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 28,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 28,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 28,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 28,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 28,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 29,
+      "lower_exact": "18260213/30392520",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 29,
+      "lower_exact": "15220961/30392520",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 29,
+      "lower_exact": "15220961/30392520",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 29,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 29,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 29,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 29,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 29,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 29,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 29,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 29,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 29,
+      "lower_exact": "1/4",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 29,
+      "lower_exact": "1/4",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 29,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 29,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 29,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 29,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 29,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 29,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 29,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 30,
+      "lower_exact": "18260213/30392520",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 30,
+      "lower_exact": "15220961/30392520",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 30,
+      "lower_exact": "15220961/30392520",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 30,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 30,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "8210921/10130840"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 30,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 30,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 30,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 30,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "23407181/30392520"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 30,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 30,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 30,
+      "lower_exact": "1/4",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 30,
+      "lower_exact": "1/4",
+      "upper_exact": "7197837/10130840"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 30,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 30,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 30,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 30,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 30,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 30,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "5678211/10130840"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "34926697/75981300"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "3145501/10130840"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 30,
+      "lower_exact": "0",
+      "upper_exact": "3982843/18995325"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 31,
+      "lower_exact": "18260213/30392520",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 31,
+      "lower_exact": "15220961/30392520",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 31,
+      "lower_exact": "15220961/30392520",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 31,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 31,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 31,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 31,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 31,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 31,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 31,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 31,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 31,
+      "lower_exact": "1/4",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 31,
+      "lower_exact": "1/4",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 31,
+      "lower_exact": "1/4",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 31,
+      "lower_exact": "1/4",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 31,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 31,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 31,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 31,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 31,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 32,
+      "lower_exact": "18260213/30392520",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 32,
+      "lower_exact": "15220961/30392520",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 32,
+      "lower_exact": "15220961/30392520",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 32,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 32,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 32,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 32,
+      "lower_exact": "33456473/75981300",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 32,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 32,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 32,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 32,
+      "lower_exact": "10662083/30392520",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 32,
+      "lower_exact": "1/4",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 32,
+      "lower_exact": "1/4",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 32,
+      "lower_exact": "1/4",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 32,
+      "lower_exact": "1/4",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 32,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 32,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 32,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 32,
+      "lower_exact": "3063953/30392520",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 32,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 33,
+      "lower_exact": "3/4",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 33,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 33,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 33,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 33,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 33,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 33,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 33,
+      "lower_exact": "1/2",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 33,
+      "lower_exact": "1/2",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 33,
+      "lower_exact": "1/2",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 33,
+      "lower_exact": "1/2",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 33,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 33,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 33,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 33,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 33,
+      "lower_exact": "1/4",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 33,
+      "lower_exact": "1/4",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 33,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 33,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 33,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 33,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 33,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 33,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 32,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 33,
+      "a_cell": 33,
+      "lower_exact": "0",
+      "upper_exact": "3/20"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 34,
+      "lower_exact": "3/4",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 34,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 34,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 34,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 34,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 34,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 34,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 34,
+      "lower_exact": "1/2",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 34,
+      "lower_exact": "1/2",
+      "upper_exact": "65319217/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 34,
+      "lower_exact": "1/2",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 34,
+      "lower_exact": "1/2",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 34,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 34,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "4/5"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 34,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 34,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 34,
+      "lower_exact": "1/4",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 34,
+      "lower_exact": "1/4",
+      "upper_exact": "37459407/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 34,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 34,
+      "lower_exact": "1/4",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 34,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 34,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "13/20"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 34,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 34,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "3338237/6078504"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "2/5"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 32,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "1818611/6078504"
+    },
+    {
+      "s_cell": 33,
+      "a_cell": 34,
+      "lower_exact": "0",
+      "upper_exact": "3/20"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 35,
+      "lower_exact": "3/4",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 35,
+      "lower_exact": "13/20",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 35,
+      "lower_exact": "13/20",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 35,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 35,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 35,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 35,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 35,
+      "lower_exact": "1/2",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 35,
+      "lower_exact": "1/2",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 35,
+      "lower_exact": "1/2",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 35,
+      "lower_exact": "1/2",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 35,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 35,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 35,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 35,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 35,
+      "lower_exact": "1/4",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 35,
+      "lower_exact": "1/4",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 35,
+      "lower_exact": "1/4",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 35,
+      "lower_exact": "1/4",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 35,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 35,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 35,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 35,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 32,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 33,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 34,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 35,
+      "a_cell": 35,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 36,
+      "lower_exact": "3/4",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 36,
+      "lower_exact": "13/20",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 36,
+      "lower_exact": "13/20",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 36,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 36,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 36,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 36,
+      "lower_exact": "1194451/2026168",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 36,
+      "lower_exact": "1/2",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 36,
+      "lower_exact": "1/2",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 36,
+      "lower_exact": "1/2",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 36,
+      "lower_exact": "1/2",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 36,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 36,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 36,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 36,
+      "lower_exact": "2426461/6078504",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 36,
+      "lower_exact": "1/4",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 36,
+      "lower_exact": "1/4",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 36,
+      "lower_exact": "1/4",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 36,
+      "lower_exact": "1/4",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 36,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 36,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 36,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 36,
+      "lower_exact": "906835/6078504",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 32,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 33,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 34,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 35,
+      "a_cell": 36,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 37,
+      "lower_exact": "41054603/50654200",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 37,
+      "lower_exact": "35989183/50654200",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 37,
+      "lower_exact": "35989183/50654200",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 37,
+      "lower_exact": "13/20",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 37,
+      "lower_exact": "13/20",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 37,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 37,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 37,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 37,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 37,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 37,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 37,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 37,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 37,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 37,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 37,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 37,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 37,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 37,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 37,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 37,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 37,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 37,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 37,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 37,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 37,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 37,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 32,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 33,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 34,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 35,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 36,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 37,
+      "a_cell": 37,
+      "lower_exact": "0",
+      "upper_exact": "19730437/151962600"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 38,
+      "lower_exact": "41054603/50654200",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 38,
+      "lower_exact": "35989183/50654200",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 38,
+      "lower_exact": "35989183/50654200",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 38,
+      "lower_exact": "13/20",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 38,
+      "lower_exact": "13/20",
+      "upper_exact": "2857885/3039252"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 38,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 38,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 38,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 38,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 38,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 38,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 38,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 38,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "12769799/15196260"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 38,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 38,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 38,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 38,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "118506127/151962600"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 38,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 38,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 38,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 38,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "524518/759813"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 38,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 38,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 38,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 38,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "29861277/50654200"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 38,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 38,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "1338259/3039252"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 32,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "17197727/50654200"
+    },
+    {
+      "s_cell": 33,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 34,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 35,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 36,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "289223/1519626"
+    },
+    {
+      "s_cell": 37,
+      "a_cell": 38,
+      "lower_exact": "0",
+      "upper_exact": "19730437/151962600"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 39,
+      "lower_exact": "41054603/50654200",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 39,
+      "lower_exact": "35989183/50654200",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 39,
+      "lower_exact": "35989183/50654200",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 39,
+      "lower_exact": "13/20",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 39,
+      "lower_exact": "13/20",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 39,
+      "lower_exact": "13/20",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 39,
+      "lower_exact": "13/20",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 39,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 39,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 39,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 39,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 39,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 39,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 39,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 39,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 39,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 39,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 39,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 39,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 39,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 39,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 39,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 39,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 39,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 39,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 39,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 39,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 32,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 33,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 34,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 35,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 36,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 37,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 38,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 39,
+      "a_cell": 39,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 40,
+      "lower_exact": "41054603/50654200",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 40,
+      "lower_exact": "35989183/50654200",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 40,
+      "lower_exact": "35989183/50654200",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 40,
+      "lower_exact": "13/20",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 40,
+      "lower_exact": "13/20",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 40,
+      "lower_exact": "13/20",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 40,
+      "lower_exact": "13/20",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 40,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 40,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 40,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 40,
+      "lower_exact": "28391053/50654200",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 40,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 40,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 40,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 40,
+      "lower_exact": "6985339/15196260",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 40,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 40,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 40,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 40,
+      "lower_exact": "15727503/50654200",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 40,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 40,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 40,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 40,
+      "lower_exact": "1593137/7598130",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 40,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 40,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 40,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 40,
+      "lower_exact": "3063953/50654200",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 32,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 33,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 34,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 35,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 36,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 37,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 38,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 39,
+      "a_cell": 40,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 0,
+      "a_cell": 41,
+      "lower_exact": "9/10",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 1,
+      "a_cell": 41,
+      "lower_exact": "4/5",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 2,
+      "a_cell": 41,
+      "lower_exact": "4/5",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 3,
+      "a_cell": 41,
+      "lower_exact": "7491881/10130840",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 4,
+      "a_cell": 41,
+      "lower_exact": "7491881/10130840",
+      "upper_exact": "1"
+    },
+    {
+      "s_cell": 5,
+      "a_cell": 41,
+      "lower_exact": "7491881/10130840",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 6,
+      "a_cell": 41,
+      "lower_exact": "7491881/10130840",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 7,
+      "a_cell": 41,
+      "lower_exact": "13/20",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 8,
+      "a_cell": 41,
+      "lower_exact": "13/20",
+      "upper_exact": "72917347/75981300"
+    },
+    {
+      "s_cell": 9,
+      "a_cell": 41,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 10,
+      "a_cell": 41,
+      "lower_exact": "13/20",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 11,
+      "a_cell": 41,
+      "lower_exact": "16691183/30392520",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 12,
+      "a_cell": 41,
+      "lower_exact": "16691183/30392520",
+      "upper_exact": "9/10"
+    },
+    {
+      "s_cell": 13,
+      "a_cell": 41,
+      "lower_exact": "16691183/30392520",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 14,
+      "a_cell": 41,
+      "lower_exact": "16691183/30392520",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 15,
+      "a_cell": 41,
+      "lower_exact": "2/5",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 16,
+      "a_cell": 41,
+      "lower_exact": "2/5",
+      "upper_exact": "42524827/50654200"
+    },
+    {
+      "s_cell": 17,
+      "a_cell": 41,
+      "lower_exact": "2/5",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 18,
+      "a_cell": 41,
+      "lower_exact": "2/5",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 19,
+      "a_cell": 41,
+      "lower_exact": "9093053/30392520",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 20,
+      "a_cell": 41,
+      "lower_exact": "9093053/30392520",
+      "upper_exact": "3/4"
+    },
+    {
+      "s_cell": 21,
+      "a_cell": 41,
+      "lower_exact": "9093053/30392520",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 22,
+      "a_cell": 41,
+      "lower_exact": "9093053/30392520",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 23,
+      "a_cell": 41,
+      "lower_exact": "3/20",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 24,
+      "a_cell": 41,
+      "lower_exact": "3/20",
+      "upper_exact": "19730437/30392520"
+    },
+    {
+      "s_cell": 25,
+      "a_cell": 41,
+      "lower_exact": "3/20",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 26,
+      "a_cell": 41,
+      "lower_exact": "3/20",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 27,
+      "a_cell": 41,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 28,
+      "a_cell": 41,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "1/2"
+    },
+    {
+      "s_cell": 29,
+      "a_cell": 41,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 30,
+      "a_cell": 41,
+      "lower_exact": "181367/2026168",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 31,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 32,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "12132307/30392520"
+    },
+    {
+      "s_cell": 33,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 34,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 35,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 36,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "1/4"
+    },
+    {
+      "s_cell": 37,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 38,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 39,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 40,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "9599597/50654200"
+    },
+    {
+      "s_cell": 41,
+      "a_cell": 41,
+      "lower_exact": "0",
+      "upper_exact": "1/10"
+    }
+  ]
+}

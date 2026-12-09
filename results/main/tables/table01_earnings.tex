@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Modelled monthly net earnings by quantile (CZK).}
+\label{tab:earnings}
+\small
+\sisetup{mode=text,group-separator={,},group-minimum-digits=4}
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}l*{5}{S[table-format=5.0]}@{}}
+\toprule
+Earnings group & {P10} & {P25} & {P50} & {P75} & {P90} \\
+\midrule
+Wage 20--29 (primary) & 20825 & 26125 & 32195 & 39836 & 50331 \\
+Salary 20--29 & 25959 & 29589 & 34244 & 39452 & 46024 \\
+Wage 30--39 & 21498 & 27911 & 36546 & 49187 & 69370 \\
+Wage all ages & 20861 & 26453 & 34309 & 45730 & 65024 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} National ISPV full-year 2025 earnings \cite{ispv}, transformed with the fixed payroll profile. Net earnings are rounded to whole CZK. The primary group is wage-sector employees aged 20--29.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

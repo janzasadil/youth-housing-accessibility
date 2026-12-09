@@ -1,0 +1,573 @@
+﻿convention,city,arrangement,specification,tau_exact,lower_exact,upper_exact,matched
+manuscript_v3,Praha,S60,constant_unit_rent,3/10,1/4,13/20,True
+manuscript_v3,Praha,S60,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Praha,S75,constant_unit_rent,3/10,0,2/5,True
+manuscript_v3,Praha,S75,shape_fixed_anchors,3/10,0,2/5,True
+manuscript_v3,Praha,S60,constant_unit_rent,2/5,0,2/5,True
+manuscript_v3,Praha,S60,shape_fixed_anchors,2/5,0,13/20,True
+manuscript_v3,Praha,S75,constant_unit_rent,2/5,0,1/4,True
+manuscript_v3,Praha,S75,shape_fixed_anchors,2/5,0,1/2,True
+manuscript_v3,Brno,S60,constant_unit_rent,3/10,0,1/2,True
+manuscript_v3,Brno,S60,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Brno,S75,constant_unit_rent,3/10,0,1/4,True
+manuscript_v3,Brno,S75,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Brno,S60,constant_unit_rent,2/5,3/20,1/2,True
+manuscript_v3,Brno,S60,shape_fixed_anchors,2/5,0,1/2,True
+manuscript_v3,Brno,S75,constant_unit_rent,2/5,0,2/5,True
+manuscript_v3,Brno,S75,shape_fixed_anchors,2/5,0,2/5,True
+manuscript_v3,Hradec Králové,S60,constant_unit_rent,3/10,0,2/5,True
+manuscript_v3,Hradec Králové,S60,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Hradec Králové,S75,constant_unit_rent,3/10,0,1/4,True
+manuscript_v3,Hradec Králové,S75,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Hradec Králové,S60,constant_unit_rent,2/5,0,1/4,True
+manuscript_v3,Hradec Králové,S60,shape_fixed_anchors,2/5,0,1/2,True
+manuscript_v3,Hradec Králové,S75,constant_unit_rent,2/5,0,1/4,True
+manuscript_v3,Hradec Králové,S75,shape_fixed_anchors,2/5,0,1/2,True
+manuscript_v3,Pardubice,S60,constant_unit_rent,3/10,0,2/5,True
+manuscript_v3,Pardubice,S60,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Pardubice,S75,constant_unit_rent,3/10,0,1/4,True
+manuscript_v3,Pardubice,S75,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Pardubice,S60,constant_unit_rent,2/5,0,1/4,True
+manuscript_v3,Pardubice,S60,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Pardubice,S75,constant_unit_rent,2/5,0,1/4,True
+manuscript_v3,Pardubice,S75,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Zlín,S60,constant_unit_rent,3/10,0,2/5,True
+manuscript_v3,Zlín,S60,shape_fixed_anchors,3/10,0,2/5,True
+manuscript_v3,Zlín,S75,constant_unit_rent,3/10,0,1/4,True
+manuscript_v3,Zlín,S75,shape_fixed_anchors,3/10,0,2/5,True
+manuscript_v3,Zlín,S60,constant_unit_rent,2/5,0,1/4,True
+manuscript_v3,Zlín,S60,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Zlín,S75,constant_unit_rent,2/5,0,1/4,True
+manuscript_v3,Zlín,S75,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Plzeň,S60,constant_unit_rent,3/10,0,2/5,True
+manuscript_v3,Plzeň,S60,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Plzeň,S75,constant_unit_rent,3/10,-1/4,0,True
+manuscript_v3,Plzeň,S75,shape_fixed_anchors,3/10,-1/4,1/2,True
+manuscript_v3,Plzeň,S60,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,Plzeň,S60,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Plzeň,S75,constant_unit_rent,2/5,-1/4,0,True
+manuscript_v3,Plzeň,S75,shape_fixed_anchors,2/5,-1/4,1/4,True
+manuscript_v3,Jihlava,S60,constant_unit_rent,3/10,0,2/5,True
+manuscript_v3,Jihlava,S60,shape_fixed_anchors,3/10,0,2/5,True
+manuscript_v3,Jihlava,S75,constant_unit_rent,3/10,0,1/4,True
+manuscript_v3,Jihlava,S75,shape_fixed_anchors,3/10,0,2/5,True
+manuscript_v3,Jihlava,S60,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,Jihlava,S60,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Jihlava,S75,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,Jihlava,S75,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Olomouc,S60,constant_unit_rent,3/10,0,2/5,True
+manuscript_v3,Olomouc,S60,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Olomouc,S75,constant_unit_rent,3/10,-1/4,0,True
+manuscript_v3,Olomouc,S75,shape_fixed_anchors,3/10,-1/4,13/20,True
+manuscript_v3,Olomouc,S60,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,Olomouc,S60,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Olomouc,S75,constant_unit_rent,2/5,-1/10,0,True
+manuscript_v3,Olomouc,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+manuscript_v3,Liberec,S60,constant_unit_rent,3/10,0,2/5,True
+manuscript_v3,Liberec,S60,shape_fixed_anchors,3/10,0,13/20,True
+manuscript_v3,Liberec,S75,constant_unit_rent,3/10,-1/4,0,True
+manuscript_v3,Liberec,S75,shape_fixed_anchors,3/10,-1/4,13/20,True
+manuscript_v3,Liberec,S60,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,Liberec,S60,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Liberec,S75,constant_unit_rent,2/5,-1/10,0,True
+manuscript_v3,Liberec,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+manuscript_v3,České Budějovice,S60,constant_unit_rent,3/10,0,1/4,True
+manuscript_v3,České Budějovice,S60,shape_fixed_anchors,3/10,0,1/2,True
+manuscript_v3,České Budějovice,S75,constant_unit_rent,3/10,-3/20,0,True
+manuscript_v3,České Budějovice,S75,shape_fixed_anchors,3/10,-3/20,2/5,True
+manuscript_v3,České Budějovice,S60,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,České Budějovice,S60,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,České Budějovice,S75,constant_unit_rent,2/5,-1/10,0,True
+manuscript_v3,České Budějovice,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+manuscript_v3,Karlovy Vary,S60,constant_unit_rent,3/10,0,1/4,True
+manuscript_v3,Karlovy Vary,S60,shape_fixed_anchors,3/10,0,1/2,True
+manuscript_v3,Karlovy Vary,S75,constant_unit_rent,3/10,0,3/20,True
+manuscript_v3,Karlovy Vary,S75,shape_fixed_anchors,3/10,0,2/5,True
+manuscript_v3,Karlovy Vary,S60,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,Karlovy Vary,S60,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Karlovy Vary,S75,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,Karlovy Vary,S75,shape_fixed_anchors,2/5,0,1/4,True
+manuscript_v3,Ostrava,S60,constant_unit_rent,3/10,0,1/4,True
+manuscript_v3,Ostrava,S60,shape_fixed_anchors,3/10,0,1/2,True
+manuscript_v3,Ostrava,S75,constant_unit_rent,3/10,-3/20,0,True
+manuscript_v3,Ostrava,S75,shape_fixed_anchors,3/10,-3/20,2/5,True
+manuscript_v3,Ostrava,S60,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,Ostrava,S60,shape_fixed_anchors,2/5,0,1/10,True
+manuscript_v3,Ostrava,S75,constant_unit_rent,2/5,-1/10,0,True
+manuscript_v3,Ostrava,S75,shape_fixed_anchors,2/5,-1/10,1/10,True
+manuscript_v3,Ústí nad Labem,S60,constant_unit_rent,3/10,0,1/4,True
+manuscript_v3,Ústí nad Labem,S60,shape_fixed_anchors,3/10,0,1/4,True
+manuscript_v3,Ústí nad Labem,S75,constant_unit_rent,3/10,-3/20,0,True
+manuscript_v3,Ústí nad Labem,S75,shape_fixed_anchors,3/10,-3/20,1/4,True
+manuscript_v3,Ústí nad Labem,S60,constant_unit_rent,2/5,0,1/10,True
+manuscript_v3,Ústí nad Labem,S60,shape_fixed_anchors,2/5,0,1/10,True
+manuscript_v3,Ústí nad Labem,S75,constant_unit_rent,2/5,-1/10,0,True
+manuscript_v3,Ústí nad Labem,S75,shape_fixed_anchors,2/5,-1/10,1/10,True
+annual_aggregate,Brno,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Brno,S60,constant_unit_rent,3/10,0,1/2,True
+annual_aggregate,Brno,S75,constant_unit_rent,3/10,0,1/4,True
+annual_aggregate,Brno,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Brno,S60,constant_unit_rent,2/5,3/20,1/2,True
+annual_aggregate,Brno,S75,constant_unit_rent,2/5,0,2/5,True
+annual_subgroup,Brno,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Brno,S60,constant_unit_rent,3/10,0,1/2,True
+annual_subgroup,Brno,S75,constant_unit_rent,3/10,0,1/4,True
+annual_subgroup,Brno,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Brno,S60,constant_unit_rent,2/5,0,3145501/10130840,True
+annual_subgroup,Brno,S75,constant_unit_rent,2/5,0,289223/1519626,True
+annual_combined,Brno,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Brno,S60,constant_unit_rent,3/10,0,1/2,True
+annual_combined,Brno,S75,constant_unit_rent,3/10,0,1/4,True
+annual_combined,Brno,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Brno,S60,constant_unit_rent,2/5,3/20,3145501/10130840,True
+annual_combined,Brno,S75,constant_unit_rent,2/5,0,289223/1519626,True
+annual_aggregate,Brno,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Brno,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Brno,S75,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Brno,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Brno,S60,shape_fixed_anchors,2/5,0,1/2,True
+annual_aggregate,Brno,S75,shape_fixed_anchors,2/5,0,2/5,True
+annual_subgroup,Brno,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Brno,S60,shape_fixed_anchors,3/10,0,5678211/10130840,True
+annual_subgroup,Brno,S75,shape_fixed_anchors,3/10,0,34926697/75981300,True
+annual_subgroup,Brno,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Brno,S60,shape_fixed_anchors,2/5,0,5678211/10130840,True
+annual_subgroup,Brno,S75,shape_fixed_anchors,2/5,0,15220963/30392520,True
+annual_combined,Brno,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Brno,S60,shape_fixed_anchors,3/10,0,5678211/10130840,True
+annual_combined,Brno,S75,shape_fixed_anchors,3/10,0,34926697/75981300,True
+annual_combined,Brno,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Brno,S60,shape_fixed_anchors,2/5,0,34926697/75981300,True
+annual_combined,Brno,S75,shape_fixed_anchors,2/5,0,2/5,True
+annual_aggregate,Hradec Králové,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Hradec Králové,S60,constant_unit_rent,3/10,0,2/5,True
+annual_aggregate,Hradec Králové,S75,constant_unit_rent,3/10,0,1/4,True
+annual_aggregate,Hradec Králové,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Hradec Králové,S60,constant_unit_rent,2/5,0,1/4,True
+annual_aggregate,Hradec Králové,S75,constant_unit_rent,2/5,0,1/4,True
+annual_subgroup,Hradec Králové,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Hradec Králové,S60,constant_unit_rent,3/10,3063953/30392520,15220963/30392520,True
+annual_subgroup,Hradec Králové,S75,constant_unit_rent,3/10,0,2132417/6078504,True
+annual_subgroup,Hradec Králové,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Hradec Králové,S60,constant_unit_rent,2/5,0,1/4,True
+annual_subgroup,Hradec Králové,S75,constant_unit_rent,2/5,0,3982843/18995325,True
+annual_combined,Hradec Králové,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Hradec Králové,S60,constant_unit_rent,3/10,3063953/30392520,2/5,True
+annual_combined,Hradec Králové,S75,constant_unit_rent,3/10,0,1/4,True
+annual_combined,Hradec Králové,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Hradec Králové,S60,constant_unit_rent,2/5,0,1/4,True
+annual_combined,Hradec Králové,S75,constant_unit_rent,2/5,0,3982843/18995325,True
+annual_aggregate,Hradec Králové,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Hradec Králové,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Hradec Králové,S75,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Hradec Králové,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Hradec Králové,S60,shape_fixed_anchors,2/5,0,1/2,True
+annual_aggregate,Hradec Králové,S75,shape_fixed_anchors,2/5,0,1/2,True
+annual_subgroup,Hradec Králové,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Hradec Králové,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_subgroup,Hradec Králové,S75,shape_fixed_anchors,3/10,0,29861277/50654200,True
+annual_subgroup,Hradec Králové,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Hradec Králové,S60,shape_fixed_anchors,2/5,0,2132417/6078504,True
+annual_subgroup,Hradec Králové,S75,shape_fixed_anchors,2/5,0,2132417/6078504,True
+annual_combined,Hradec Králové,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Hradec Králové,S60,shape_fixed_anchors,3/10,3063953/30392520,13/20,True
+annual_combined,Hradec Králové,S75,shape_fixed_anchors,3/10,0,29861277/50654200,True
+annual_combined,Hradec Králové,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Hradec Králové,S60,shape_fixed_anchors,2/5,0,2132417/6078504,True
+annual_combined,Hradec Králové,S75,shape_fixed_anchors,2/5,0,2132417/6078504,True
+annual_aggregate,Jihlava,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Jihlava,S60,constant_unit_rent,3/10,0,2/5,True
+annual_aggregate,Jihlava,S75,constant_unit_rent,3/10,0,1/4,True
+annual_aggregate,Jihlava,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Jihlava,S60,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,Jihlava,S75,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,Jihlava,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Jihlava,S60,constant_unit_rent,3/10,0,7622833/30392520,True
+annual_subgroup,Jihlava,S75,constant_unit_rent,3/10,0,289223/1519626,True
+annual_subgroup,Jihlava,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Jihlava,S60,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,Jihlava,S75,constant_unit_rent,2/5,0,1/10,True
+annual_combined,Jihlava,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Jihlava,S60,constant_unit_rent,3/10,0,7622833/30392520,True
+annual_combined,Jihlava,S75,constant_unit_rent,3/10,0,612791/6078504,True
+annual_combined,Jihlava,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Jihlava,S60,constant_unit_rent,2/5,0,1/10,True
+annual_combined,Jihlava,S75,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,Jihlava,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Jihlava,S60,shape_fixed_anchors,3/10,0,2/5,True
+annual_aggregate,Jihlava,S75,shape_fixed_anchors,3/10,0,2/5,True
+annual_aggregate,Jihlava,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Jihlava,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Jihlava,S75,shape_fixed_anchors,2/5,0,1/4,True
+annual_subgroup,Jihlava,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Jihlava,S60,shape_fixed_anchors,3/10,0,15220963/30392520,True
+annual_subgroup,Jihlava,S75,shape_fixed_anchors,3/10,0,15220963/30392520,True
+annual_subgroup,Jihlava,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Jihlava,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_subgroup,Jihlava,S75,shape_fixed_anchors,2/5,0,1/4,True
+annual_combined,Jihlava,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Jihlava,S60,shape_fixed_anchors,3/10,0,2/5,True
+annual_combined,Jihlava,S75,shape_fixed_anchors,3/10,0,2/5,True
+annual_combined,Jihlava,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Jihlava,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_combined,Jihlava,S75,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Karlovy Vary,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Karlovy Vary,S60,constant_unit_rent,3/10,0,1/4,True
+annual_aggregate,Karlovy Vary,S75,constant_unit_rent,3/10,0,3/20,True
+annual_aggregate,Karlovy Vary,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Karlovy Vary,S60,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,Karlovy Vary,S75,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,Karlovy Vary,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Karlovy Vary,S60,constant_unit_rent,3/10,0,1/4,True
+annual_subgroup,Karlovy Vary,S75,constant_unit_rent,3/10,0,3/20,True
+annual_subgroup,Karlovy Vary,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Karlovy Vary,S60,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,Karlovy Vary,S75,constant_unit_rent,2/5,0,1/10,True
+annual_combined,Karlovy Vary,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Karlovy Vary,S60,constant_unit_rent,3/10,0,1/4,True
+annual_combined,Karlovy Vary,S75,constant_unit_rent,3/10,0,3/20,True
+annual_combined,Karlovy Vary,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Karlovy Vary,S60,constant_unit_rent,2/5,0,1/10,True
+annual_combined,Karlovy Vary,S75,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,Karlovy Vary,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Karlovy Vary,S60,shape_fixed_anchors,3/10,0,1/2,True
+annual_aggregate,Karlovy Vary,S75,shape_fixed_anchors,3/10,0,2/5,True
+annual_aggregate,Karlovy Vary,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Karlovy Vary,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Karlovy Vary,S75,shape_fixed_anchors,2/5,0,1/4,True
+annual_subgroup,Karlovy Vary,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Karlovy Vary,S60,shape_fixed_anchors,3/10,0,1/2,True
+annual_subgroup,Karlovy Vary,S75,shape_fixed_anchors,3/10,0,34926697/75981300,True
+annual_subgroup,Karlovy Vary,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Karlovy Vary,S60,shape_fixed_anchors,2/5,0,325175/2026168,True
+annual_subgroup,Karlovy Vary,S75,shape_fixed_anchors,2/5,0,325175/2026168,True
+annual_combined,Karlovy Vary,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Karlovy Vary,S60,shape_fixed_anchors,3/10,0,1/2,True
+annual_combined,Karlovy Vary,S75,shape_fixed_anchors,3/10,0,2/5,True
+annual_combined,Karlovy Vary,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Karlovy Vary,S60,shape_fixed_anchors,2/5,0,325175/2026168,True
+annual_combined,Karlovy Vary,S75,shape_fixed_anchors,2/5,0,325175/2026168,True
+annual_aggregate,Liberec,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Liberec,S60,constant_unit_rent,3/10,0,2/5,True
+annual_aggregate,Liberec,S75,constant_unit_rent,3/10,-1/4,0,True
+annual_aggregate,Liberec,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Liberec,S60,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,Liberec,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_subgroup,Liberec,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Liberec,S60,constant_unit_rent,3/10,0,7622833/30392520,True
+annual_subgroup,Liberec,S75,constant_unit_rent,3/10,-289223/1519626,0,True
+annual_subgroup,Liberec,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Liberec,S60,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,Liberec,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_combined,Liberec,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Liberec,S60,constant_unit_rent,3/10,0,7622833/30392520,True
+annual_combined,Liberec,S75,constant_unit_rent,3/10,-612791/6078504,0,True
+annual_combined,Liberec,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Liberec,S60,constant_unit_rent,2/5,0,1/10,True
+annual_combined,Liberec,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_aggregate,Liberec,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Liberec,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Liberec,S75,shape_fixed_anchors,3/10,-1/4,13/20,True
+annual_aggregate,Liberec,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Liberec,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Liberec,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+annual_subgroup,Liberec,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Liberec,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_subgroup,Liberec,S75,shape_fixed_anchors,3/10,-289223/1519626,29861277/50654200,True
+annual_subgroup,Liberec,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Liberec,S60,shape_fixed_anchors,2/5,0,2132417/6078504,True
+annual_subgroup,Liberec,S75,shape_fixed_anchors,2/5,-1/10,2132417/6078504,True
+annual_combined,Liberec,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Liberec,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_combined,Liberec,S75,shape_fixed_anchors,3/10,-612791/6078504,29861277/50654200,True
+annual_combined,Liberec,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Liberec,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_combined,Liberec,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+annual_aggregate,Olomouc,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Olomouc,S60,constant_unit_rent,3/10,0,2/5,True
+annual_aggregate,Olomouc,S75,constant_unit_rent,3/10,-1/4,0,True
+annual_aggregate,Olomouc,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Olomouc,S60,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,Olomouc,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_subgroup,Olomouc,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Olomouc,S60,constant_unit_rent,3/10,0,7622833/30392520,True
+annual_subgroup,Olomouc,S75,constant_unit_rent,3/10,-289223/1519626,0,True
+annual_subgroup,Olomouc,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Olomouc,S60,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,Olomouc,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_combined,Olomouc,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Olomouc,S60,constant_unit_rent,3/10,0,7622833/30392520,True
+annual_combined,Olomouc,S75,constant_unit_rent,3/10,-612791/6078504,0,True
+annual_combined,Olomouc,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Olomouc,S60,constant_unit_rent,2/5,0,1/10,True
+annual_combined,Olomouc,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_aggregate,Olomouc,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Olomouc,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Olomouc,S75,shape_fixed_anchors,3/10,-1/4,13/20,True
+annual_aggregate,Olomouc,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Olomouc,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Olomouc,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+annual_subgroup,Olomouc,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Olomouc,S60,shape_fixed_anchors,3/10,0,15220963/30392520,True
+annual_subgroup,Olomouc,S75,shape_fixed_anchors,3/10,-289223/1519626,1338259/3039252,True
+annual_subgroup,Olomouc,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Olomouc,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_subgroup,Olomouc,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+annual_combined,Olomouc,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Olomouc,S60,shape_fixed_anchors,3/10,0,15220963/30392520,True
+annual_combined,Olomouc,S75,shape_fixed_anchors,3/10,-612791/6078504,1338259/3039252,True
+annual_combined,Olomouc,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Olomouc,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_combined,Olomouc,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+annual_aggregate,Ostrava,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Ostrava,S60,constant_unit_rent,3/10,0,1/4,True
+annual_aggregate,Ostrava,S75,constant_unit_rent,3/10,-3/20,0,True
+annual_aggregate,Ostrava,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Ostrava,S60,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,Ostrava,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_subgroup,Ostrava,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Ostrava,S60,constant_unit_rent,3/10,0,1/4,True
+annual_subgroup,Ostrava,S75,constant_unit_rent,3/10,-3/20,0,True
+annual_subgroup,Ostrava,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Ostrava,S60,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,Ostrava,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_combined,Ostrava,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Ostrava,S60,constant_unit_rent,3/10,0,1/4,True
+annual_combined,Ostrava,S75,constant_unit_rent,3/10,-3/20,0,True
+annual_combined,Ostrava,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Ostrava,S60,constant_unit_rent,2/5,0,1/10,True
+annual_combined,Ostrava,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_aggregate,Ostrava,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Ostrava,S60,shape_fixed_anchors,3/10,0,1/2,True
+annual_aggregate,Ostrava,S75,shape_fixed_anchors,3/10,-3/20,2/5,True
+annual_aggregate,Ostrava,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Ostrava,S60,shape_fixed_anchors,2/5,0,1/10,True
+annual_aggregate,Ostrava,S75,shape_fixed_anchors,2/5,-1/10,1/10,True
+annual_subgroup,Ostrava,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Ostrava,S60,shape_fixed_anchors,3/10,0,2132417/6078504,True
+annual_subgroup,Ostrava,S75,shape_fixed_anchors,3/10,-3/20,7622833/30392520,True
+annual_subgroup,Ostrava,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Ostrava,S60,shape_fixed_anchors,2/5,0,1/10,True
+annual_subgroup,Ostrava,S75,shape_fixed_anchors,2/5,-1/10,1/10,True
+annual_combined,Ostrava,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Ostrava,S60,shape_fixed_anchors,3/10,0,2132417/6078504,True
+annual_combined,Ostrava,S75,shape_fixed_anchors,3/10,-3/20,7622833/30392520,True
+annual_combined,Ostrava,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Ostrava,S60,shape_fixed_anchors,2/5,0,1/10,True
+annual_combined,Ostrava,S75,shape_fixed_anchors,2/5,-1/10,1/10,True
+annual_aggregate,Pardubice,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Pardubice,S60,constant_unit_rent,3/10,0,2/5,True
+annual_aggregate,Pardubice,S75,constant_unit_rent,3/10,0,1/4,True
+annual_aggregate,Pardubice,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Pardubice,S60,constant_unit_rent,2/5,0,1/4,True
+annual_aggregate,Pardubice,S75,constant_unit_rent,2/5,0,1/4,True
+annual_subgroup,Pardubice,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Pardubice,S60,constant_unit_rent,3/10,0,2/5,True
+annual_subgroup,Pardubice,S75,constant_unit_rent,3/10,0,17197727/50654200,True
+annual_subgroup,Pardubice,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Pardubice,S60,constant_unit_rent,2/5,0,1/4,True
+annual_subgroup,Pardubice,S75,constant_unit_rent,2/5,0,1/4,True
+annual_combined,Pardubice,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Pardubice,S60,constant_unit_rent,3/10,0,2/5,True
+annual_combined,Pardubice,S75,constant_unit_rent,3/10,0,1/4,True
+annual_combined,Pardubice,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Pardubice,S60,constant_unit_rent,2/5,0,1/4,True
+annual_combined,Pardubice,S75,constant_unit_rent,2/5,0,1/4,True
+annual_aggregate,Pardubice,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Pardubice,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Pardubice,S75,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Pardubice,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Pardubice,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Pardubice,S75,shape_fixed_anchors,2/5,0,1/4,True
+annual_subgroup,Pardubice,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Pardubice,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_subgroup,Pardubice,S75,shape_fixed_anchors,3/10,0,13/20,True
+annual_subgroup,Pardubice,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Pardubice,S60,shape_fixed_anchors,2/5,0,2132417/6078504,True
+annual_subgroup,Pardubice,S75,shape_fixed_anchors,2/5,0,2132417/6078504,True
+annual_combined,Pardubice,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Pardubice,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_combined,Pardubice,S75,shape_fixed_anchors,3/10,0,13/20,True
+annual_combined,Pardubice,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Pardubice,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_combined,Pardubice,S75,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Plzeň,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Plzeň,S60,constant_unit_rent,3/10,0,2/5,True
+annual_aggregate,Plzeň,S75,constant_unit_rent,3/10,-1/4,0,True
+annual_aggregate,Plzeň,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Plzeň,S60,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,Plzeň,S75,constant_unit_rent,2/5,-1/4,0,True
+annual_subgroup,Plzeň,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Plzeň,S60,constant_unit_rent,3/10,0,2/5,True
+annual_subgroup,Plzeň,S75,constant_unit_rent,3/10,-1/4,0,True
+annual_subgroup,Plzeň,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Plzeň,S60,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,Plzeň,S75,constant_unit_rent,2/5,-1/4,0,True
+annual_combined,Plzeň,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Plzeň,S60,constant_unit_rent,3/10,0,2/5,True
+annual_combined,Plzeň,S75,constant_unit_rent,3/10,-1/4,0,True
+annual_combined,Plzeň,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Plzeň,S60,constant_unit_rent,2/5,0,1/10,True
+annual_combined,Plzeň,S75,constant_unit_rent,2/5,-1/4,0,True
+annual_aggregate,Plzeň,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Plzeň,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Plzeň,S75,shape_fixed_anchors,3/10,-1/4,1/2,True
+annual_aggregate,Plzeň,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Plzeň,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Plzeň,S75,shape_fixed_anchors,2/5,-1/4,1/4,True
+annual_subgroup,Plzeň,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Plzeň,S60,shape_fixed_anchors,3/10,0,15220963/30392520,True
+annual_subgroup,Plzeň,S75,shape_fixed_anchors,3/10,-1/4,1338259/3039252,True
+annual_subgroup,Plzeň,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Plzeň,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_subgroup,Plzeň,S75,shape_fixed_anchors,2/5,-1/4,1/4,True
+annual_combined,Plzeň,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Plzeň,S60,shape_fixed_anchors,3/10,0,15220963/30392520,True
+annual_combined,Plzeň,S75,shape_fixed_anchors,3/10,-1/4,2132417/6078504,True
+annual_combined,Plzeň,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Plzeň,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_combined,Plzeň,S75,shape_fixed_anchors,2/5,-1/4,1/4,True
+annual_aggregate,Praha,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Praha,S60,constant_unit_rent,3/10,1/4,13/20,True
+annual_aggregate,Praha,S75,constant_unit_rent,3/10,0,2/5,True
+annual_aggregate,Praha,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Praha,S60,constant_unit_rent,2/5,0,2/5,True
+annual_aggregate,Praha,S75,constant_unit_rent,2/5,0,1/4,True
+annual_subgroup,Praha,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Praha,S60,constant_unit_rent,3/10,0,34926697/75981300,True
+annual_subgroup,Praha,S75,constant_unit_rent,3/10,0,3982843/18995325,True
+annual_subgroup,Praha,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Praha,S60,constant_unit_rent,2/5,3063953/30392520,15220963/30392520,True
+annual_subgroup,Praha,S75,constant_unit_rent,2/5,0,2132417/6078504,True
+annual_combined,Praha,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Praha,S60,constant_unit_rent,3/10,1/4,34926697/75981300,True
+annual_combined,Praha,S75,constant_unit_rent,3/10,0,3982843/18995325,True
+annual_combined,Praha,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Praha,S60,constant_unit_rent,2/5,3063953/30392520,2/5,True
+annual_combined,Praha,S75,constant_unit_rent,2/5,0,1/4,True
+annual_aggregate,Praha,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Praha,S60,shape_fixed_anchors,3/10,0,13/20,True
+annual_aggregate,Praha,S75,shape_fixed_anchors,3/10,0,2/5,True
+annual_aggregate,Praha,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Praha,S60,shape_fixed_anchors,2/5,0,13/20,True
+annual_aggregate,Praha,S75,shape_fixed_anchors,2/5,0,1/2,True
+annual_subgroup,Praha,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Praha,S60,shape_fixed_anchors,3/10,0,29861277/50654200,True
+annual_subgroup,Praha,S75,shape_fixed_anchors,3/10,0,17197727/50654200,True
+annual_subgroup,Praha,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Praha,S60,shape_fixed_anchors,2/5,0,13/20,True
+annual_subgroup,Praha,S75,shape_fixed_anchors,2/5,0,1/2,True
+annual_combined,Praha,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Praha,S60,shape_fixed_anchors,3/10,0,3338237/6078504,True
+annual_combined,Praha,S75,shape_fixed_anchors,3/10,0,1818611/6078504,True
+annual_combined,Praha,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Praha,S60,shape_fixed_anchors,2/5,0,13/20,True
+annual_combined,Praha,S75,shape_fixed_anchors,2/5,0,1/2,True
+annual_aggregate,Zlín,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Zlín,S60,constant_unit_rent,3/10,0,2/5,True
+annual_aggregate,Zlín,S75,constant_unit_rent,3/10,0,1/4,True
+annual_aggregate,Zlín,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Zlín,S60,constant_unit_rent,2/5,0,1/4,True
+annual_aggregate,Zlín,S75,constant_unit_rent,2/5,0,1/4,True
+annual_subgroup,Zlín,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Zlín,S60,constant_unit_rent,3/10,0,2/5,True
+annual_subgroup,Zlín,S75,constant_unit_rent,3/10,0,1/4,True
+annual_subgroup,Zlín,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Zlín,S60,constant_unit_rent,2/5,0,325175/2026168,True
+annual_subgroup,Zlín,S75,constant_unit_rent,2/5,0,3652043/30392520,True
+annual_combined,Zlín,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Zlín,S60,constant_unit_rent,3/10,0,2/5,True
+annual_combined,Zlín,S75,constant_unit_rent,3/10,0,1/4,True
+annual_combined,Zlín,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Zlín,S60,constant_unit_rent,2/5,0,325175/2026168,True
+annual_combined,Zlín,S75,constant_unit_rent,2/5,0,3652043/30392520,True
+annual_aggregate,Zlín,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Zlín,S60,shape_fixed_anchors,3/10,0,2/5,True
+annual_aggregate,Zlín,S75,shape_fixed_anchors,3/10,0,2/5,True
+annual_aggregate,Zlín,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Zlín,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Zlín,S75,shape_fixed_anchors,2/5,0,1/4,True
+annual_subgroup,Zlín,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Zlín,S60,shape_fixed_anchors,3/10,0,15220963/30392520,True
+annual_subgroup,Zlín,S75,shape_fixed_anchors,3/10,0,1338259/3039252,True
+annual_subgroup,Zlín,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Zlín,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_subgroup,Zlín,S75,shape_fixed_anchors,2/5,0,1/4,True
+annual_combined,Zlín,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Zlín,S60,shape_fixed_anchors,3/10,0,2/5,True
+annual_combined,Zlín,S75,shape_fixed_anchors,3/10,0,17197727/50654200,True
+annual_combined,Zlín,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Zlín,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_combined,Zlín,S75,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,Ústí nad Labem,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,Ústí nad Labem,S60,constant_unit_rent,3/10,0,1/4,True
+annual_aggregate,Ústí nad Labem,S75,constant_unit_rent,3/10,-3/20,0,True
+annual_aggregate,Ústí nad Labem,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,Ústí nad Labem,S60,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,Ústí nad Labem,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_subgroup,Ústí nad Labem,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,Ústí nad Labem,S60,constant_unit_rent,3/10,0,325175/2026168,True
+annual_subgroup,Ústí nad Labem,S75,constant_unit_rent,3/10,-3982843/18995325,0,True
+annual_subgroup,Ústí nad Labem,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,Ústí nad Labem,S60,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,Ústí nad Labem,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_combined,Ústí nad Labem,A,constant_unit_rent,3/10,0,0,True
+annual_combined,Ústí nad Labem,S60,constant_unit_rent,3/10,0,325175/2026168,True
+annual_combined,Ústí nad Labem,S75,constant_unit_rent,3/10,-3/20,0,True
+annual_combined,Ústí nad Labem,A,constant_unit_rent,2/5,0,0,True
+annual_combined,Ústí nad Labem,S60,constant_unit_rent,2/5,0,1/10,True
+annual_combined,Ústí nad Labem,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_aggregate,Ústí nad Labem,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,Ústí nad Labem,S60,shape_fixed_anchors,3/10,0,1/4,True
+annual_aggregate,Ústí nad Labem,S75,shape_fixed_anchors,3/10,-3/20,1/4,True
+annual_aggregate,Ústí nad Labem,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,Ústí nad Labem,S60,shape_fixed_anchors,2/5,0,1/10,True
+annual_aggregate,Ústí nad Labem,S75,shape_fixed_anchors,2/5,-1/10,1/10,True
+annual_subgroup,Ústí nad Labem,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,Ústí nad Labem,S60,shape_fixed_anchors,3/10,0,2132417/6078504,True
+annual_subgroup,Ústí nad Labem,S75,shape_fixed_anchors,3/10,-3982843/18995325,2132417/6078504,True
+annual_subgroup,Ústí nad Labem,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,Ústí nad Labem,S60,shape_fixed_anchors,2/5,0,1/10,True
+annual_subgroup,Ústí nad Labem,S75,shape_fixed_anchors,2/5,-1/10,1/10,True
+annual_combined,Ústí nad Labem,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,Ústí nad Labem,S60,shape_fixed_anchors,3/10,0,1/4,True
+annual_combined,Ústí nad Labem,S75,shape_fixed_anchors,3/10,-3/20,1/4,True
+annual_combined,Ústí nad Labem,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,Ústí nad Labem,S60,shape_fixed_anchors,2/5,0,1/10,True
+annual_combined,Ústí nad Labem,S75,shape_fixed_anchors,2/5,-1/10,1/10,True
+annual_aggregate,České Budějovice,A,constant_unit_rent,3/10,0,0,True
+annual_aggregate,České Budějovice,S60,constant_unit_rent,3/10,0,1/4,True
+annual_aggregate,České Budějovice,S75,constant_unit_rent,3/10,-3/20,0,True
+annual_aggregate,České Budějovice,A,constant_unit_rent,2/5,0,0,True
+annual_aggregate,České Budějovice,S60,constant_unit_rent,2/5,0,1/10,True
+annual_aggregate,České Budějovice,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_subgroup,České Budějovice,A,constant_unit_rent,3/10,0,0,True
+annual_subgroup,České Budějovice,S60,constant_unit_rent,3/10,0,3145501/10130840,True
+annual_subgroup,České Budějovice,S75,constant_unit_rent,3/10,-289223/1519626,0,True
+annual_subgroup,České Budějovice,A,constant_unit_rent,2/5,0,0,True
+annual_subgroup,České Budějovice,S60,constant_unit_rent,2/5,0,1/10,True
+annual_subgroup,České Budějovice,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_combined,České Budějovice,A,constant_unit_rent,3/10,0,0,True
+annual_combined,České Budějovice,S60,constant_unit_rent,3/10,3063953/50654200,3982843/18995325,True
+annual_combined,České Budějovice,S75,constant_unit_rent,3/10,-4534177/50654200,0,True
+annual_combined,České Budějovice,A,constant_unit_rent,2/5,0,0,True
+annual_combined,České Budějovice,S60,constant_unit_rent,2/5,0,1/10,True
+annual_combined,České Budějovice,S75,constant_unit_rent,2/5,-1/10,0,True
+annual_aggregate,České Budějovice,A,shape_fixed_anchors,3/10,0,0,True
+annual_aggregate,České Budějovice,S60,shape_fixed_anchors,3/10,0,1/2,True
+annual_aggregate,České Budějovice,S75,shape_fixed_anchors,3/10,-3/20,2/5,True
+annual_aggregate,České Budějovice,A,shape_fixed_anchors,2/5,0,0,True
+annual_aggregate,České Budějovice,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_aggregate,České Budějovice,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+annual_subgroup,České Budějovice,A,shape_fixed_anchors,3/10,0,0,True
+annual_subgroup,České Budějovice,S60,shape_fixed_anchors,3/10,0,5678211/10130840,True
+annual_subgroup,České Budějovice,S75,shape_fixed_anchors,3/10,-289223/1519626,15220963/30392520,True
+annual_subgroup,České Budějovice,A,shape_fixed_anchors,2/5,0,0,True
+annual_subgroup,České Budějovice,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_subgroup,České Budějovice,S75,shape_fixed_anchors,2/5,-1/10,1/4,True
+annual_combined,České Budějovice,A,shape_fixed_anchors,3/10,0,0,True
+annual_combined,České Budějovice,S60,shape_fixed_anchors,3/10,0,34926697/75981300,True
+annual_combined,České Budějovice,S75,shape_fixed_anchors,3/10,-4534177/50654200,2/5,True
+annual_combined,České Budějovice,A,shape_fixed_anchors,2/5,0,0,True
+annual_combined,České Budějovice,S60,shape_fixed_anchors,2/5,0,1/4,True
+annual_combined,České Budějovice,S75,shape_fixed_anchors,2/5,-1/10,1/4,True

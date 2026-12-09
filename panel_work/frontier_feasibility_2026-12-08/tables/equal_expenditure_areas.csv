@@ -1,0 +1,53 @@
+﻿model,city,baseline_reference_czk,alone_cost_lower,alone_cost_upper,reference_area_per_person,shared_anchor_area_per_person,constant_equal_expenditure_area,constant_area_change,shape_guaranteed_equal_expenditure_area,shape_possible_area_status,market_size_domain_verified,scope
+manuscript_v3,Praha,12300.0,12300.0,14350.0,30,35.5,38.924050632911396,0.2974683544303797,38.924050632911396,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Brno,10590.0,10590.0,12355.0,30,35.0,38.64963503649635,0.28832116788321166,38.64963503649635,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Hradec Králové,9210.0,9210.0,10745.0,30,35.0,41.486486486486484,0.38288288288288286,41.486486486486484,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Pardubice,8550.0,8550.0,10260.0,30,35.0,40.140845070422536,0.3380281690140845,40.140845070422536,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Zlín,8400.0,8400.0,9520.0,30,35.0,38.18181818181818,0.2727272727272727,38.18181818181818,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Plzeň,8190.0,8190.0,9828.0,30,35.0,36.23893805309734,0.2079646017699115,36.23893805309734,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Jihlava,8160.0,8160.0,9520.0,30,35.0,38.490566037735846,0.2830188679245283,38.490566037735846,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Olomouc,8085.0,8085.0,9702.0,30,35.0,37.25806451612903,0.24193548387096775,37.25806451612903,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Liberec,7950.0,7950.0,10070.0,30,35.0,37.06293706293706,0.23543123543123542,37.06293706293706,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,České Budějovice,7710.0,7710.0,9252.0,30,35.0,37.42718446601942,0.24757281553398058,37.42718446601942,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Karlovy Vary,7020.0,7020.0,8424.0,30,33.5,37.54010695187166,0.25133689839572193,37.54010695187166,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Ostrava,6690.0,6690.0,8028.0,30,35.0,35.96774193548387,0.1989247311827957,35.96774193548387,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+manuscript_v3,Ústí nad Labem,6300.0,6300.0,7560.0,30,34.0,36.41618497109827,0.2138728323699422,36.41618497109827,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Praha,12300.0,12300.0,14350.0,30,35.5,38.924050632911396,0.2974683544303797,38.924050632911396,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Brno,10590.0,10590.0,12355.0,30,35.0,38.64963503649635,0.28832116788321166,38.64963503649635,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Hradec Králové,9210.0,9210.0,10745.0,30,35.0,41.486486486486484,0.38288288288288286,41.486486486486484,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Pardubice,8550.0,8550.0,10260.0,30,35.0,40.140845070422536,0.3380281690140845,40.140845070422536,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Zlín,8400.0,8400.0,9520.0,30,35.0,38.18181818181818,0.2727272727272727,38.18181818181818,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Plzeň,8190.0,8190.0,9828.0,30,35.0,36.23893805309734,0.2079646017699115,36.23893805309734,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Jihlava,8160.0,8160.0,9520.0,30,35.0,38.490566037735846,0.2830188679245283,38.490566037735846,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Olomouc,8085.0,8085.0,9702.0,30,35.0,37.25806451612903,0.24193548387096775,37.25806451612903,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Liberec,7950.0,7950.0,10070.0,30,35.0,37.06293706293706,0.23543123543123542,37.06293706293706,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,České Budějovice,7710.0,7710.0,9252.0,30,35.0,37.42718446601942,0.24757281553398058,37.42718446601942,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Karlovy Vary,7020.0,7020.0,8424.0,30,33.5,37.54010695187166,0.25133689839572193,37.54010695187166,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Ostrava,6690.0,6690.0,8028.0,30,35.0,35.96774193548387,0.1989247311827957,35.96774193548387,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_aggregate,Ústí nad Labem,6300.0,6300.0,7560.0,30,34.0,36.41618497109827,0.2138728323699422,36.41618497109827,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Praha,12300.0,12300.0,14350.0,30,35.5,38.924050632911396,0.2974683544303797,38.924050632911396,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Brno,10590.0,10590.0,12355.0,30,35.0,38.64963503649635,0.28832116788321166,38.64963503649635,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Hradec Králové,9210.0,9210.0,10745.0,30,35.0,41.486486486486484,0.38288288288288286,41.486486486486484,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Pardubice,8550.0,8550.0,10260.0,30,35.0,40.140845070422536,0.3380281690140845,40.140845070422536,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Zlín,8400.0,8400.0,9520.0,30,35.0,38.18181818181818,0.2727272727272727,38.18181818181818,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Plzeň,8190.0,8190.0,9828.0,30,35.0,36.23893805309734,0.2079646017699115,36.23893805309734,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Jihlava,8160.0,8160.0,9520.0,30,35.0,38.490566037735846,0.2830188679245283,38.490566037735846,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Olomouc,8085.0,8085.0,9702.0,30,35.0,37.25806451612903,0.24193548387096775,37.25806451612903,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Liberec,7950.0,7950.0,10070.0,30,35.0,37.06293706293706,0.23543123543123542,37.06293706293706,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,České Budějovice,7710.0,7710.0,9252.0,30,35.0,37.42718446601942,0.24757281553398058,37.42718446601942,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Karlovy Vary,7020.0,7020.0,8424.0,30,33.5,37.54010695187166,0.25133689839572193,37.54010695187166,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Ostrava,6690.0,6690.0,8028.0,30,35.0,35.96774193548387,0.1989247311827957,35.96774193548387,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_subgroup,Ústí nad Labem,6300.0,6300.0,7560.0,30,34.0,36.41618497109827,0.2138728323699422,36.41618497109827,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Praha,12300.0,12300.0,14350.0,30,35.5,38.924050632911396,0.2974683544303797,38.924050632911396,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Brno,10590.0,10590.0,12355.0,30,35.0,38.64963503649635,0.28832116788321166,38.64963503649635,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Hradec Králové,9210.0,9210.0,10745.0,30,35.0,41.486486486486484,0.38288288288288286,41.486486486486484,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Pardubice,8550.0,8550.0,10260.0,30,35.0,40.140845070422536,0.3380281690140845,40.140845070422536,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Zlín,8400.0,8400.0,9520.0,30,35.0,38.18181818181818,0.2727272727272727,38.18181818181818,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Plzeň,8190.0,8190.0,9828.0,30,35.0,36.23893805309734,0.2079646017699115,36.23893805309734,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Jihlava,8160.0,8160.0,9520.0,30,35.0,38.490566037735846,0.2830188679245283,38.490566037735846,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Olomouc,8085.0,8085.0,9702.0,30,35.0,37.25806451612903,0.24193548387096775,37.25806451612903,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Liberec,7950.0,7950.0,10070.0,30,35.0,37.06293706293706,0.23543123543123542,37.06293706293706,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,České Budějovice,7710.0,7710.0,9252.0,30,35.0,37.42718446601942,0.24757281553398058,37.42718446601942,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Karlovy Vary,7020.0,7020.0,8424.0,30,33.5,37.54010695187166,0.25133689839572193,37.54010695187166,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Ostrava,6690.0,6690.0,8028.0,30,35.0,35.96774193548387,0.1989247311827957,35.96774193548387,unbounded_under_shape_class,False,rent_only_accounting_counterfactual
+annual_combined,Ústí nad Labem,6300.0,6300.0,7560.0,30,34.0,36.41618497109827,0.2138728323699422,36.41618497109827,unbounded_under_shape_class,False,rent_only_accounting_counterfactual

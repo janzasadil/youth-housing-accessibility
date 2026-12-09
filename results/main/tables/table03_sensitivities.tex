@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Selected housing-cost sensitivities at the 40\% criterion.}
+\label{tab:sensitivities}
+\small
+\sisetup{mode=text,group-separator={,},group-minimum-digits=4}
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}l*{3}{S[table-format=5.1]}@{}}
+\toprule
+Housing specification & {Praha} & {Brno} & {Ostrava} \\
+\midrule
+\multicolumn{4}{l}{\textit{Panel A. Required monthly net earnings (CZK)}} \\
+\addlinespace[3pt]
+A: baseline & 30750.0 & 26475.0 & 16725.0 \\
+A: +\num{3500} CZK extras & 39500.0 & 35225.0 & 25475.0 \\
+A: 40 m$^2$ & 41000.0 & 35300.0 & 22300.0 \\
+S60: baseline & 23700.0 & 20550.0 & 13950.0 \\
+S75: baseline & 29625.0 & 25687.5 & 17437.5 \\
+\addlinespace[6pt]
+\multicolumn{4}{l}{\textit{Panel B. Financial accessibility bounds (\%)}} \\
+\addlinespace[3pt]
+A: baseline & \multicolumn{1}{c}{[\num{50}, \num{75}]} & \multicolumn{1}{c}{[\num{50}, \num{75}]} & \multicolumn{1}{c}{[\num{90}, \num{100}]} \\
+A: +\num{3500} CZK extras & \multicolumn{1}{c}{[\num{25}, \num{50}]} & \multicolumn{1}{c}{[\num{25}, \num{50}]} & \multicolumn{1}{c}{[\num{75}, \num{90}]} \\
+A: 40 m$^2$ & \multicolumn{1}{c}{[\num{10}, \num{25}]} & \multicolumn{1}{c}{[\num{25}, \num{50}]} & \multicolumn{1}{c}{[\num{75}, \num{90}]} \\
+S60: baseline & \multicolumn{1}{c}{[\num{75}, \num{90}]} & \multicolumn{1}{c}{[\num{90}, \num{100}]} & \multicolumn{1}{c}{[\num{90}, \num{100}]} \\
+S75: baseline & \multicolumn{1}{c}{[\num{50}, \num{75}]} & \multicolumn{1}{c}{[\num{75}, \num{90}]} & \multicolumn{1}{c}{[\num{90}, \num{100}]} \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Sources: \cite{mf_2025,ispv}. Primary earnings benchmark; 1 CZK tolerance. Extras are monthly per person. Area sensitivity holds category unit prices fixed. Panel A is rounded to 0.1 CZK; Panel B reports identification bounds, not confidence intervals.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

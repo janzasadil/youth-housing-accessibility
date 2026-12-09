@@ -1,0 +1,21 @@
+analysis_id: conditional-critical-ratio-log-rent-v1
+status: conditional_exploratory
+scientifically_validated: false
+strict_historical_gate_open: false
+reference_years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+earnings_information_sets: [aggregate_only, subgroups_only, combined]
+weight_mode: stored_4dp_envelope
+rental_specifications: [constant_unit_rent, shape_fixed_anchors]
+arrangements: [S60, S75]
+fixed_thresholds: [0.30, 0.40]
+perturbation:
+  parameters: category_specific_log_rent_changes
+  domain: independent_delta1_delta3_in_closed_minus_rho_plus_rho_box
+  adverse_corner: delta1_minus_rho_delta3_plus_rho
+  favourable_corner: delta1_plus_rho_delta3_minus_rho
+  reference_areas: fixed
+  earnings_information: fixed
+  extra_costs: unchanged_zero
+critical_event: sharp_lower_probability_for_closed_endpoint_interval
+positivity: rational_certificate_strictly_greater_than_zero
+real_time_information_set: false

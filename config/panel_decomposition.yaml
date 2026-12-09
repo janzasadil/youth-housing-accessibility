@@ -1,0 +1,18 @@
+analysis_id: conditional-historical-decomposition-v1
+status: conditional_exploratory
+scientifically_validated: false
+strict_historical_gate_open: false
+reference_years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+comparisons: [consecutive, cumulative_2019]
+include_2019_zero_baseline: true
+arrangements: [S60, S75]
+rental_specifications: [constant_unit_rent, shape_fixed_anchors]
+earnings_information_sets: [aggregate_only, subgroups_only, combined]
+weight_mode: stored_4dp_envelope
+thresholds: [0.30, 0.40]
+accessibility_method: exact_joint_mass_quantile_LP
+decomposition: two_factor_endpoint_Shapley
+rental_factor: entire_annual_rental_inputs_including_reference_area_anchors
+earnings_factor: entire_annual_payroll_net_endpoints_and_subgroup_weights
+cpi: descriptive_savings_only_annual_national_all_households_2025_base
+real_time_information_set: false

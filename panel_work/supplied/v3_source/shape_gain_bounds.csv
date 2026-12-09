@@ -1,0 +1,53 @@
+city,threshold_pct,arrangement,baseline_lo_pp,baseline_hi_pp,shape_lo_pp,shape_hi_pp
+Prague,30,S60,25,65,0,65
+Prague,30,S75,0,40,0,40
+Prague,40,S60,0,40,0,65
+Prague,40,S75,0,25,0,50
+Brno,30,S60,0,50,0,65
+Brno,30,S75,0,25,0,65
+Brno,40,S60,15,50,0,50
+Brno,40,S75,0,40,0,40
+Hradec Králové,30,S60,0,40,0,65
+Hradec Králové,30,S75,0,25,0,65
+Hradec Králové,40,S60,0,25,0,50
+Hradec Králové,40,S75,0,25,0,50
+Pardubice,30,S60,0,40,0,65
+Pardubice,30,S75,0,25,0,65
+Pardubice,40,S60,0,25,0,25
+Pardubice,40,S75,0,25,0,25
+Zlín,30,S60,0,40,0,40
+Zlín,30,S75,0,25,0,40
+Zlín,40,S60,0,25,0,25
+Zlín,40,S75,0,25,0,25
+Plzeň,30,S60,0,40,0,65
+Plzeň,30,S75,-25,0,-25,50
+Plzeň,40,S60,0,10,0,25
+Plzeň,40,S75,-25,0,-25,25
+Jihlava,30,S60,0,40,0,40
+Jihlava,30,S75,0,25,0,40
+Jihlava,40,S60,0,10,0,25
+Jihlava,40,S75,0,10,0,25
+Olomouc,30,S60,0,40,0,65
+Olomouc,30,S75,-25,0,-25,65
+Olomouc,40,S60,0,10,0,25
+Olomouc,40,S75,-10,0,-10,25
+Liberec,30,S60,0,40,0,65
+Liberec,30,S75,-25,0,-25,65
+Liberec,40,S60,0,10,0,25
+Liberec,40,S75,-10,0,-10,25
+České Budějovice,30,S60,0,25,0,50
+České Budějovice,30,S75,-15,0,-15,40
+České Budějovice,40,S60,0,10,0,25
+České Budějovice,40,S75,-10,0,-10,25
+Karlovy Vary,30,S60,0,25,0,50
+Karlovy Vary,30,S75,0,15,0,40
+Karlovy Vary,40,S60,0,10,0,25
+Karlovy Vary,40,S75,0,10,0,25
+Ostrava,30,S60,0,25,0,50
+Ostrava,30,S75,-15,0,-15,40
+Ostrava,40,S60,0,10,0,10
+Ostrava,40,S75,-10,0,-10,10
+Ústí nad Labem,30,S60,0,25,0,25
+Ústí nad Labem,30,S75,-15,0,-15,25
+Ústí nad Labem,40,S60,0,10,0,10
+Ústí nad Labem,40,S75,-10,0,-10,10

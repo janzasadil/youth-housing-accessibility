@@ -1,0 +1,17 @@
+{
+  "offline_replay_files": 20,
+  "byte_identical": true,
+  "protected_prior_files": 1933,
+  "all_preserved": true,
+  "new_tests": 15,
+  "independent_reference_lp_pairs": 176,
+  "signed_reverse_checks": 176,
+  "primary_threshold_baseline_optimization_checks": 1940,
+  "canonical_reproduction": "104 manuscript intervals,468 annual rows,13 city anchors",
+  "kernel_regions": 3288,
+  "all_kernel_bounds_exact_rational_primal_dual_values": true,
+  "historical_source_gate_open": false,
+  "manuscript_modified": false,
+  "mean_restrictions": false,
+  "new_data": false
+}

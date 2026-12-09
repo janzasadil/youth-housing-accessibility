@@ -1,0 +1,26 @@
+snapshot: '2025-11-15'
+rent_reference_period: '2025-09-30; pooled observations 2021-10-01 through 2025-09-30'
+earnings_period: rok 2025
+primary_group: wage_20_29
+rounding_eps_czk: 1.0
+thresholds: {start: 0.20, stop: 0.60, step: 0.01}
+scenarios:
+  A: {name: Alone, size_class: 1, area_m2: 30, occupants: 1, extras_per_person: 0}
+  S: {name: Sharing, size_class: 3, area_m2: 75, occupants: 2, extras_per_person: 0}
+  C: {name: Couple, size_class: 2, area_m2: 50, occupants: 2, extras_per_person: 0}
+earnings_groups:
+  wage_20_29: {sector: MZDOVA, age_group: 20 - 29 let, label: 'Wage sector, 20–29'}
+  salary_20_29: {sector: PLATOVA, age_group: 20 - 29 let, label: 'Salary sector, 20–29'}
+  wage_30_39: {sector: MZDOVA, age_group: 30 - 39 let, label: 'Wage sector, 30–39'}
+  wage_all: {sector: MZDOVA, age_group: CELKEM, label: 'Wage sector, all ages'}
+cities: [Praha, Brno, Ostrava, Plzeň, Olomouc, Liberec, Hradec Králové, Pardubice, České Budějovice, Ústí nad Labem, Karlovy Vary, Jihlava, Zlín]
+focus_cities: [Praha, Brno, Ostrava]
+sensitivity:
+  alone_areas: [25, 30, 35, 40]
+  shared_areas: [65, 75, 85]
+  shared_occupants: [2, 3]
+  extras: [0, 2000, 3500, 5000]
+  residual_budgets: [10000, 15000, 20000]
+  savings: [0, 2000]
+area_interpretation: constant-price arithmetic scaling; no source-supported feasible-area interval
+city_aggregation: unweighted per-class median on common cadastral support for classes 1,2,3

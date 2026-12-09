@@ -1,0 +1,1941 @@
+﻿model,city,tau,tau_exact,conditional,scientific_source_gate_open,scope,saving_exact,matched
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,3489/20,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,3489/10,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,29901/20,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,13206/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,5283/2,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,13209/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,3552,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,22311/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,8925/2,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,22314/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,10515/2,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,30261/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,12105/2,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,30264/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,45882/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,fixed_reference,12300,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,3489/20,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,3489/10,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,29901/20,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,13206/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,35517/10,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,22311/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,4577,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,23459/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,5372,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,30261/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,12565/2,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,32564/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,36539/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,40514/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,51007/5,True
+manuscript_v3,Praha,0.3,3/10,True,False,linked_baseline_interval,12300,True
+manuscript_v3,Praha,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Praha,0.4,2/5,True,False,fixed_reference,4624/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,fixed_reference,9248/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,fixed_reference,14548/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,fixed_reference,19848/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,fixed_reference,3970,True
+manuscript_v3,Praha,0.4,2/5,True,False,fixed_reference,19852/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,fixed_reference,40676/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,fixed_reference,12300,True
+manuscript_v3,Praha,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Praha,0.4,2/5,True,False,linked_baseline_interval,6068/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,linked_baseline_interval,12136/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,linked_baseline_interval,17436/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,linked_baseline_interval,22736/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,linked_baseline_interval,4548,True
+manuscript_v3,Praha,0.4,2/5,True,False,linked_baseline_interval,22744/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,linked_baseline_interval,42122/5,True
+manuscript_v3,Praha,0.4,2/5,True,False,linked_baseline_interval,12300,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,2328/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,4656/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,18417/10,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,13761/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,5505/2,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,13764/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,7095/2,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,21711/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,8685/2,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,21714/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,37332/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,fixed_reference,10590,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,2328/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,4656/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,32229/20,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,22917/10,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,16011/5,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,41127/10,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,41133/10,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,41139/10,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,49083/10,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,57027/10,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,57033/10,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,57039/10,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,162939/20,True
+manuscript_v3,Brno,0.3,3/10,True,False,linked_baseline_interval,10590,True
+manuscript_v3,Brno,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Brno,0.4,2/5,True,False,fixed_reference,349/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,fixed_reference,698/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,fixed_reference,5998/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,fixed_reference,11298/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,fixed_reference,2260,True
+manuscript_v3,Brno,0.4,2/5,True,False,fixed_reference,11302/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,fixed_reference,32126/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,fixed_reference,10590,True
+manuscript_v3,Brno,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Brno,0.4,2/5,True,False,linked_baseline_interval,349/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,linked_baseline_interval,698/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,linked_baseline_interval,5998/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,linked_baseline_interval,11298/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,linked_baseline_interval,6285/2,True
+manuscript_v3,Brno,0.4,2/5,True,False,linked_baseline_interval,20127/5,True
+manuscript_v3,Brno,0.4,2/5,True,False,linked_baseline_interval,73077/10,True
+manuscript_v3,Brno,0.4,2/5,True,False,linked_baseline_interval,10590,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,fixed_reference,6861/10,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,fixed_reference,6861/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,fixed_reference,10836/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,fixed_reference,14811/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,fixed_reference,5925/2,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,fixed_reference,14814/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,fixed_reference,30432/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,fixed_reference,9210,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,4551/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,9102/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,13077/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,17052/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,3411,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,17058/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,31554/5,True
+manuscript_v3,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,9210,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,fixed_reference,2199/5,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,fixed_reference,4398/5,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,fixed_reference,25224/5,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,fixed_reference,9210,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,5298/5,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,10596/5,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,28323/5,True
+manuscript_v3,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,9210,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,fixed_reference,3561/10,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,fixed_reference,3561/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,fixed_reference,7536/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,fixed_reference,11511/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,fixed_reference,4605/2,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,fixed_reference,11514/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,fixed_reference,27132/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,fixed_reference,8550,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,linked_baseline_interval,4551/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,linked_baseline_interval,9102/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,linked_baseline_interval,13077/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,linked_baseline_interval,17052/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,linked_baseline_interval,3411,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,linked_baseline_interval,17058/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,linked_baseline_interval,29904/5,True
+manuscript_v3,Pardubice,0.3,3/10,True,False,linked_baseline_interval,8550,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,fixed_reference,549/5,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,fixed_reference,1098/5,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,fixed_reference,21924/5,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,fixed_reference,8550,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,linked_baseline_interval,549/5,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,linked_baseline_interval,1098/5,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,linked_baseline_interval,21924/5,True
+manuscript_v3,Pardubice,0.4,2/5,True,False,linked_baseline_interval,8550,True
+manuscript_v3,Zlín,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Zlín,0.3,3/10,True,False,fixed_reference,2811/10,True
+manuscript_v3,Zlín,0.3,3/10,True,False,fixed_reference,2811/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,fixed_reference,6786/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,fixed_reference,10761/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,fixed_reference,4305/2,True
+manuscript_v3,Zlín,0.3,3/10,True,False,fixed_reference,10764/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,fixed_reference,26382/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,fixed_reference,8400,True
+manuscript_v3,Zlín,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Zlín,0.3,3/10,True,False,linked_baseline_interval,2811/10,True
+manuscript_v3,Zlín,0.3,3/10,True,False,linked_baseline_interval,2811/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,linked_baseline_interval,6786/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,linked_baseline_interval,10761/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,linked_baseline_interval,5425/2,True
+manuscript_v3,Zlín,0.3,3/10,True,False,linked_baseline_interval,16364/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,linked_baseline_interval,29182/5,True
+manuscript_v3,Zlín,0.3,3/10,True,False,linked_baseline_interval,8400,True
+manuscript_v3,Zlín,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Zlín,0.4,2/5,True,False,fixed_reference,174/5,True
+manuscript_v3,Zlín,0.4,2/5,True,False,fixed_reference,348/5,True
+manuscript_v3,Zlín,0.4,2/5,True,False,fixed_reference,21174/5,True
+manuscript_v3,Zlín,0.4,2/5,True,False,fixed_reference,8400,True
+manuscript_v3,Zlín,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Zlín,0.4,2/5,True,False,linked_baseline_interval,174/5,True
+manuscript_v3,Zlín,0.4,2/5,True,False,linked_baseline_interval,348/5,True
+manuscript_v3,Zlín,0.4,2/5,True,False,linked_baseline_interval,21174/5,True
+manuscript_v3,Zlín,0.4,2/5,True,False,linked_baseline_interval,8400,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,fixed_reference,1761/10,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,fixed_reference,1761/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,fixed_reference,5736/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,fixed_reference,9711/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,fixed_reference,3885/2,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,fixed_reference,9714/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,fixed_reference,25332/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,fixed_reference,8190,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,linked_baseline_interval,4551/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,linked_baseline_interval,9102/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,linked_baseline_interval,13077/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,linked_baseline_interval,17052/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,linked_baseline_interval,3411,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,linked_baseline_interval,17058/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,linked_baseline_interval,29004/5,True
+manuscript_v3,Plzeň,0.3,3/10,True,False,linked_baseline_interval,8190,True
+manuscript_v3,Plzeň,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Plzeň,0.4,2/5,True,False,fixed_reference,4095,True
+manuscript_v3,Plzeň,0.4,2/5,True,False,fixed_reference,8190,True
+manuscript_v3,Plzeň,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Plzeň,0.4,2/5,True,False,linked_baseline_interval,4095,True
+manuscript_v3,Plzeň,0.4,2/5,True,False,linked_baseline_interval,8190,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,fixed_reference,1611/10,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,fixed_reference,1611/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,fixed_reference,5586/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,fixed_reference,9561/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,fixed_reference,3825/2,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,fixed_reference,9564/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,fixed_reference,25182/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,fixed_reference,8160,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,linked_baseline_interval,1611/10,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,linked_baseline_interval,1611/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,linked_baseline_interval,5586/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,linked_baseline_interval,9561/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,linked_baseline_interval,5185/2,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,linked_baseline_interval,16364/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,linked_baseline_interval,28582/5,True
+manuscript_v3,Jihlava,0.3,3/10,True,False,linked_baseline_interval,8160,True
+manuscript_v3,Jihlava,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Jihlava,0.4,2/5,True,False,fixed_reference,4080,True
+manuscript_v3,Jihlava,0.4,2/5,True,False,fixed_reference,8160,True
+manuscript_v3,Jihlava,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Jihlava,0.4,2/5,True,False,linked_baseline_interval,4080,True
+manuscript_v3,Jihlava,0.4,2/5,True,False,linked_baseline_interval,8160,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,fixed_reference,618/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,fixed_reference,1236/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,fixed_reference,5211/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,fixed_reference,9186/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,fixed_reference,3675/2,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,fixed_reference,9189/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,fixed_reference,24807/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,fixed_reference,8085,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,linked_baseline_interval,4551/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,linked_baseline_interval,9102/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,linked_baseline_interval,13077/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,linked_baseline_interval,17052/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,linked_baseline_interval,3411,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,linked_baseline_interval,17058/5,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,linked_baseline_interval,57483/10,True
+manuscript_v3,Olomouc,0.3,3/10,True,False,linked_baseline_interval,8085,True
+manuscript_v3,Olomouc,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Olomouc,0.4,2/5,True,False,fixed_reference,8085/2,True
+manuscript_v3,Olomouc,0.4,2/5,True,False,fixed_reference,8085,True
+manuscript_v3,Olomouc,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Olomouc,0.4,2/5,True,False,linked_baseline_interval,8085/2,True
+manuscript_v3,Olomouc,0.4,2/5,True,False,linked_baseline_interval,8085,True
+manuscript_v3,Liberec,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Liberec,0.3,3/10,True,False,fixed_reference,561/10,True
+manuscript_v3,Liberec,0.3,3/10,True,False,fixed_reference,561/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,fixed_reference,4536/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,fixed_reference,8511/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,fixed_reference,3405/2,True
+manuscript_v3,Liberec,0.3,3/10,True,False,fixed_reference,8514/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,fixed_reference,24132/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,fixed_reference,7950,True
+manuscript_v3,Liberec,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Liberec,0.3,3/10,True,False,linked_baseline_interval,4551/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,linked_baseline_interval,9102/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,linked_baseline_interval,13077/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,linked_baseline_interval,17052/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,linked_baseline_interval,3411,True
+manuscript_v3,Liberec,0.3,3/10,True,False,linked_baseline_interval,17058/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,linked_baseline_interval,28404/5,True
+manuscript_v3,Liberec,0.3,3/10,True,False,linked_baseline_interval,7950,True
+manuscript_v3,Liberec,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Liberec,0.4,2/5,True,False,fixed_reference,3975,True
+manuscript_v3,Liberec,0.4,2/5,True,False,fixed_reference,7950,True
+manuscript_v3,Liberec,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Liberec,0.4,2/5,True,False,linked_baseline_interval,3975,True
+manuscript_v3,Liberec,0.4,2/5,True,False,linked_baseline_interval,7950,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,fixed_reference,7311/10,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,fixed_reference,7311/5,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,fixed_reference,45861/10,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,fixed_reference,7710,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,7947/10,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,7947/5,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,46497/10,True
+manuscript_v3,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,7710,True
+manuscript_v3,České Budějovice,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,České Budějovice,0.4,2/5,True,False,fixed_reference,3855,True
+manuscript_v3,České Budějovice,0.4,2/5,True,False,fixed_reference,7710,True
+manuscript_v3,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,3855,True
+manuscript_v3,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,7710,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,fixed_reference,3861/10,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,fixed_reference,3861/5,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,fixed_reference,38961/10,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,fixed_reference,7020,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,7947/10,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,7947/5,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,43047/10,True
+manuscript_v3,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,7020,True
+manuscript_v3,Karlovy Vary,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Karlovy Vary,0.4,2/5,True,False,fixed_reference,3510,True
+manuscript_v3,Karlovy Vary,0.4,2/5,True,False,fixed_reference,7020,True
+manuscript_v3,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,3510,True
+manuscript_v3,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,7020,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,fixed_reference,2211/10,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,fixed_reference,2211/5,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,fixed_reference,35661/10,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,fixed_reference,6690,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,linked_baseline_interval,7947/10,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,linked_baseline_interval,7947/5,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,linked_baseline_interval,41397/10,True
+manuscript_v3,Ostrava,0.3,3/10,True,False,linked_baseline_interval,6690,True
+manuscript_v3,Ostrava,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Ostrava,0.4,2/5,True,False,fixed_reference,3345,True
+manuscript_v3,Ostrava,0.4,2/5,True,False,fixed_reference,6690,True
+manuscript_v3,Ostrava,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Ostrava,0.4,2/5,True,False,linked_baseline_interval,3345,True
+manuscript_v3,Ostrava,0.4,2/5,True,False,linked_baseline_interval,6690,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,0,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,261/10,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,261/5,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,31761/10,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,6300,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,0,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,261/10,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,261/5,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,31761/10,True
+manuscript_v3,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,6300,True
+manuscript_v3,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,0,True
+manuscript_v3,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,3150,True
+manuscript_v3,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,6300,True
+manuscript_v3,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,0,True
+manuscript_v3,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,3150,True
+manuscript_v3,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,6300,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,8730454527/50000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,8730454527/25000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,149526300873/100000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,132065391819/50000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,52828358727600009/20000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,26415280363800009/10000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,71039080612800009/20000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,44623800249/10000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,17849960499600003/4000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,8925200449800003/2000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,21029681309400003/4000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,30261202149/5000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,30261752649/5000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,30262303149/5000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,91762303149/10000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,fixed_reference,12300,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,8730454527/50000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,8730454527/25000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,149526300873/100000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,132065391819/50000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,44398049133/12500000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,44623800249/10000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,91539080612800009/20000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,46915280363800009/10000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,107437684661800009/20000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,30261202149/5000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,25129681309400003/4000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,13025200449800003/2000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,29230121709400003/4000000000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,40512303149/5000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,102012303149/10000000,True
+annual_aggregate,Praha,0.3,3/10,True,False,linked_baseline_interval,12300,True
+annual_aggregate,Praha,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Praha,0.4,2/5,True,False,fixed_reference,4624600083/5000000,True
+annual_aggregate,Praha,0.4,2/5,True,False,fixed_reference,4624600083/2500000,True
+annual_aggregate,Praha,0.4,2/5,True,False,fixed_reference,14548734849/5000000,True
+annual_aggregate,Praha,0.4,2/5,True,False,fixed_reference,4962067383/1250000,True
+annual_aggregate,Praha,0.4,2/5,True,False,fixed_reference,4962250883/1250000,True
+annual_aggregate,Praha,0.4,2/5,True,False,fixed_reference,4962434383/1250000,True
+annual_aggregate,Praha,0.4,2/5,True,False,fixed_reference,20337434383/2500000,True
+annual_aggregate,Praha,0.4,2/5,True,False,fixed_reference,12300,True
+annual_aggregate,Praha,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Praha,0.4,2/5,True,False,linked_baseline_interval,6069506628399997/5000000000000,True
+annual_aggregate,Praha,0.4,2/5,True,False,linked_baseline_interval,6069506628399997/2500000000000,True
+annual_aggregate,Praha,0.4,2/5,True,False,linked_baseline_interval,8719273969899997/2500000000000,True
+annual_aggregate,Praha,0.4,2/5,True,False,linked_baseline_interval,11369041311399997/2500000000000,True
+annual_aggregate,Praha,0.4,2/5,True,False,linked_baseline_interval,22739550622799997/5000000000000,True
+annual_aggregate,Praha,0.4,2/5,True,False,linked_baseline_interval,56852546557/12500000,True
+annual_aggregate,Praha,0.4,2/5,True,False,linked_baseline_interval,210602546557/25000000,True
+annual_aggregate,Praha,0.4,2/5,True,False,linked_baseline_interval,12300,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,46565391819/100000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,46565391819/50000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,23023049133/12500000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,27523800249/10000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,11009960499600003/4000000000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,5505200449800003/2000000000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,14189681309400003/4000000000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,21711202149/5000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,21711752649/5000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,21712303149/5000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,74662303149/10000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,fixed_reference,10590,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,46565391819/100000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,46565391819/50000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,20144858073/12500000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,22918694553/10000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,80060138739/25000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,205647082191/50000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,16452647375280003/4000000000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,8226764087640003/2000000000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,19632368185080003/4000000000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,71285025609/12500000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,71287778109/12500000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,71290530609/12500000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,203665530609/25000000,True
+annual_aggregate,Brno,0.3,3/10,True,False,linked_baseline_interval,10590,True
+annual_aggregate,Brno,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Brno,0.4,2/5,True,False,fixed_reference,349600083/5000000,True
+annual_aggregate,Brno,0.4,2/5,True,False,fixed_reference,349600083/2500000,True
+annual_aggregate,Brno,0.4,2/5,True,False,fixed_reference,5998734849/5000000,True
+annual_aggregate,Brno,0.4,2/5,True,False,fixed_reference,2824567383/1250000,True
+annual_aggregate,Brno,0.4,2/5,True,False,fixed_reference,2824750883/1250000,True
+annual_aggregate,Brno,0.4,2/5,True,False,fixed_reference,2824934383/1250000,True
+annual_aggregate,Brno,0.4,2/5,True,False,fixed_reference,16062434383/2500000,True
+annual_aggregate,Brno,0.4,2/5,True,False,fixed_reference,10590,True
+annual_aggregate,Brno,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Brno,0.4,2/5,True,False,linked_baseline_interval,349600083/5000000,True
+annual_aggregate,Brno,0.4,2/5,True,False,linked_baseline_interval,349600083/2500000,True
+annual_aggregate,Brno,0.4,2/5,True,False,linked_baseline_interval,5998734849/5000000,True
+annual_aggregate,Brno,0.4,2/5,True,False,linked_baseline_interval,2824567383/1250000,True
+annual_aggregate,Brno,0.4,2/5,True,False,linked_baseline_interval,3927875883/1250000,True
+annual_aggregate,Brno,0.4,2/5,True,False,linked_baseline_interval,5031184383/1250000,True
+annual_aggregate,Brno,0.4,2/5,True,False,linked_baseline_interval,18268684383/2500000,True
+annual_aggregate,Brno,0.4,2/5,True,False,linked_baseline_interval,10590,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,fixed_reference,13723800249/20000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,fixed_reference,13723800249/10000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,fixed_reference,43346204547/20000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,fixed_reference,14811202149/5000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,fixed_reference,14811752649/5000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,fixed_reference,14812303149/5000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,fixed_reference,60862303149/10000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,fixed_reference,9210,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/20000000000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/10000000000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,26157821909699991/10000000000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,34107123934199991/10000000000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,68218651868399991/20000000000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,170557639671/50000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,631057639671/100000000,True
+annual_aggregate,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,9210,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,fixed_reference,1099567383/2500000,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,fixed_reference,1099567383/1250000,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,fixed_reference,12612067383/2500000,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,fixed_reference,9210,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,1059760136599999/1000000000000,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,1059760136599999/500000000000,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,5664760136599999/1000000000000,True
+annual_aggregate,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,9210,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,fixed_reference,7123800249/20000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,fixed_reference,7123800249/10000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,fixed_reference,30146204547/20000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,fixed_reference,11511202149/5000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,fixed_reference,11511752649/5000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,fixed_reference,11512303149/5000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,fixed_reference,54262303149/10000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,fixed_reference,8550,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/20000000000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/10000000000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,linked_baseline_interval,26157821909699991/10000000000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,linked_baseline_interval,34107123934199991/10000000000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,linked_baseline_interval,68218651868399991/20000000000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,linked_baseline_interval,170557639671/50000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,linked_baseline_interval,598057639671/100000000,True
+annual_aggregate,Pardubice,0.3,3/10,True,False,linked_baseline_interval,8550,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,fixed_reference,274567383/2500000,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,fixed_reference,274567383/1250000,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,fixed_reference,10962067383/2500000,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,fixed_reference,8550,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,linked_baseline_interval,274567383/2500000,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,linked_baseline_interval,274567383/1250000,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,linked_baseline_interval,10962067383/2500000,True
+annual_aggregate,Pardubice,0.4,2/5,True,False,linked_baseline_interval,8550,True
+annual_aggregate,Zlín,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Zlín,0.3,3/10,True,False,fixed_reference,5623800249/20000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,fixed_reference,5623800249/10000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,fixed_reference,27146204547/20000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,fixed_reference,10761202149/5000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,fixed_reference,10761752649/5000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,fixed_reference,10762303149/5000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,fixed_reference,52762303149/10000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,fixed_reference,8400,True
+annual_aggregate,Zlín,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Zlín,0.3,3/10,True,False,linked_baseline_interval,5623800249/20000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,linked_baseline_interval,5623800249/10000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,linked_baseline_interval,27146204547/20000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,linked_baseline_interval,10761202149/5000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,linked_baseline_interval,13561752649/5000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,linked_baseline_interval,16362303149/5000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,linked_baseline_interval,58362303149/10000000,True
+annual_aggregate,Zlín,0.3,3/10,True,False,linked_baseline_interval,8400,True
+annual_aggregate,Zlín,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Zlín,0.4,2/5,True,False,fixed_reference,87067383/2500000,True
+annual_aggregate,Zlín,0.4,2/5,True,False,fixed_reference,87067383/1250000,True
+annual_aggregate,Zlín,0.4,2/5,True,False,fixed_reference,10587067383/2500000,True
+annual_aggregate,Zlín,0.4,2/5,True,False,fixed_reference,8400,True
+annual_aggregate,Zlín,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Zlín,0.4,2/5,True,False,linked_baseline_interval,87067383/2500000,True
+annual_aggregate,Zlín,0.4,2/5,True,False,linked_baseline_interval,87067383/1250000,True
+annual_aggregate,Zlín,0.4,2/5,True,False,linked_baseline_interval,10587067383/2500000,True
+annual_aggregate,Zlín,0.4,2/5,True,False,linked_baseline_interval,8400,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,fixed_reference,3523800249/20000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,fixed_reference,3523800249/10000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,fixed_reference,22946204547/20000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,fixed_reference,9711202149/5000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,fixed_reference,9711752649/5000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,fixed_reference,9712303149/5000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,fixed_reference,50662303149/10000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,fixed_reference,8190,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/20000000000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/10000000000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,linked_baseline_interval,26157821909699991/10000000000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,linked_baseline_interval,34107123934199991/10000000000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,linked_baseline_interval,68218651868399991/20000000000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,linked_baseline_interval,170557639671/50000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,linked_baseline_interval,580057639671/100000000,True
+annual_aggregate,Plzeň,0.3,3/10,True,False,linked_baseline_interval,8190,True
+annual_aggregate,Plzeň,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Plzeň,0.4,2/5,True,False,fixed_reference,4095,True
+annual_aggregate,Plzeň,0.4,2/5,True,False,fixed_reference,8190,True
+annual_aggregate,Plzeň,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Plzeň,0.4,2/5,True,False,linked_baseline_interval,4095,True
+annual_aggregate,Plzeň,0.4,2/5,True,False,linked_baseline_interval,8190,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,fixed_reference,3223800249/20000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,fixed_reference,3223800249/10000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,fixed_reference,22346204547/20000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,fixed_reference,9561202149/5000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,fixed_reference,9561752649/5000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,fixed_reference,9562303149/5000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,fixed_reference,50362303149/10000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,fixed_reference,8160,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,linked_baseline_interval,3223800249/20000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,linked_baseline_interval,3223800249/10000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,linked_baseline_interval,22346204547/20000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,linked_baseline_interval,9561202149/5000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,linked_baseline_interval,12961752649/5000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,linked_baseline_interval,16362303149/5000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,linked_baseline_interval,57162303149/10000000,True
+annual_aggregate,Jihlava,0.3,3/10,True,False,linked_baseline_interval,8160,True
+annual_aggregate,Jihlava,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Jihlava,0.4,2/5,True,False,fixed_reference,4080,True
+annual_aggregate,Jihlava,0.4,2/5,True,False,fixed_reference,8160,True
+annual_aggregate,Jihlava,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Jihlava,0.4,2/5,True,False,linked_baseline_interval,4080,True
+annual_aggregate,Jihlava,0.4,2/5,True,False,linked_baseline_interval,8160,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,fixed_reference,2473800249/20000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,fixed_reference,2473800249/10000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,fixed_reference,20846204547/20000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,fixed_reference,9186202149/5000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,fixed_reference,9186752649/5000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,fixed_reference,9187303149/5000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,fixed_reference,49612303149/10000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,fixed_reference,8085,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/20000000000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/10000000000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,linked_baseline_interval,26157821909699991/10000000000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,linked_baseline_interval,34107123934199991/10000000000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,linked_baseline_interval,68218651868399991/20000000000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,linked_baseline_interval,170557639671/50000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,linked_baseline_interval,574807639671/100000000,True
+annual_aggregate,Olomouc,0.3,3/10,True,False,linked_baseline_interval,8085,True
+annual_aggregate,Olomouc,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Olomouc,0.4,2/5,True,False,fixed_reference,8085/2,True
+annual_aggregate,Olomouc,0.4,2/5,True,False,fixed_reference,8085,True
+annual_aggregate,Olomouc,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Olomouc,0.4,2/5,True,False,linked_baseline_interval,8085/2,True
+annual_aggregate,Olomouc,0.4,2/5,True,False,linked_baseline_interval,8085,True
+annual_aggregate,Liberec,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Liberec,0.3,3/10,True,False,fixed_reference,1123800249/20000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,fixed_reference,1123800249/10000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,fixed_reference,18146204547/20000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,fixed_reference,8511202149/5000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,fixed_reference,8511752649/5000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,fixed_reference,8512303149/5000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,fixed_reference,48262303149/10000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,fixed_reference,7950,True
+annual_aggregate,Liberec,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Liberec,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/20000000000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/10000000000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,linked_baseline_interval,26157821909699991/10000000000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,linked_baseline_interval,34107123934199991/10000000000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,linked_baseline_interval,68218651868399991/20000000000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,linked_baseline_interval,170557639671/50000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,linked_baseline_interval,568057639671/100000000,True
+annual_aggregate,Liberec,0.3,3/10,True,False,linked_baseline_interval,7950,True
+annual_aggregate,Liberec,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Liberec,0.4,2/5,True,False,fixed_reference,3975,True
+annual_aggregate,Liberec,0.4,2/5,True,False,fixed_reference,7950,True
+annual_aggregate,Liberec,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Liberec,0.4,2/5,True,False,linked_baseline_interval,3975,True
+annual_aggregate,Liberec,0.4,2/5,True,False,linked_baseline_interval,7950,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,fixed_reference,7311202149/10000000,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,fixed_reference,7311202149/5000000,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,fixed_reference,45861202149/10000000,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,fixed_reference,7710,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,3179280409799997/4000000000000,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,3179280409799997/2000000000000,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,18599280409799997/4000000000000,True
+annual_aggregate,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,7710,True
+annual_aggregate,České Budějovice,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,České Budějovice,0.4,2/5,True,False,fixed_reference,3855,True
+annual_aggregate,České Budějovice,0.4,2/5,True,False,fixed_reference,7710,True
+annual_aggregate,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,3855,True
+annual_aggregate,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,7710,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,fixed_reference,3861202149/10000000,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,fixed_reference,3861202149/5000000,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,fixed_reference,38961202149/10000000,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,fixed_reference,7020,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,3179280409799997/4000000000000,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,3179280409799997/2000000000000,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,17219280409799997/4000000000000,True
+annual_aggregate,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,7020,True
+annual_aggregate,Karlovy Vary,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Karlovy Vary,0.4,2/5,True,False,fixed_reference,3510,True
+annual_aggregate,Karlovy Vary,0.4,2/5,True,False,fixed_reference,7020,True
+annual_aggregate,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,3510,True
+annual_aggregate,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,7020,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,fixed_reference,2211202149/10000000,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,fixed_reference,2211202149/5000000,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,fixed_reference,35661202149/10000000,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,fixed_reference,6690,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,linked_baseline_interval,3179280409799997/4000000000000,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,linked_baseline_interval,3179280409799997/2000000000000,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,linked_baseline_interval,16559280409799997/4000000000000,True
+annual_aggregate,Ostrava,0.3,3/10,True,False,linked_baseline_interval,6690,True
+annual_aggregate,Ostrava,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Ostrava,0.4,2/5,True,False,fixed_reference,3345,True
+annual_aggregate,Ostrava,0.4,2/5,True,False,fixed_reference,6690,True
+annual_aggregate,Ostrava,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Ostrava,0.4,2/5,True,False,linked_baseline_interval,3345,True
+annual_aggregate,Ostrava,0.4,2/5,True,False,linked_baseline_interval,6690,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,0,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,261202149/10000000,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,261202149/5000000,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,31761202149/10000000,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,6300,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,261202149/10000000,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,261202149/5000000,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,31761202149/10000000,True
+annual_aggregate,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,6300,True
+annual_aggregate,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,0,True
+annual_aggregate,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,3150,True
+annual_aggregate,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,6300,True
+annual_aggregate,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_aggregate,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,3150,True
+annual_aggregate,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,6300,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,2815961545799997/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,2815961545799997/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,169193100543/100000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,5643693481350003/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,13652822100150003/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,20022821547/6250000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,32037615475200003/10000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,16019358237600003/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,36599766748500009/10000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,10290204255450003/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,20580959010900009/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,5145377377725003/1250000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,11161412481075003/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,120320702067/25000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,120323454567/25000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,120326207067/25000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,539688032001/100000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,299035617867/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,299041122867/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,299046627867/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,303182886687/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,307319145507/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,307324650507/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,307330155507/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,922330155507/100000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,fixed_reference,12300,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,2815961545799997/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,2815961545799997/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,3024901060349997/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,3233840574899997/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,1420405449/800000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,5643693481350003/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,5852632995900003/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,6061572510450003/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,14070701129250003/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,20022821547/6250000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,164361362667/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,84270076479/25000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,179521076649/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,9525100017/2500000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,20233183301550003/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,10708083284550003/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,42954654531800021/10000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,4307697592540003/1000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,45319558271600003/10000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,5945267577224997/1250000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,12170242195124997/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,62249746179/12500000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,51169256709200003/10000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,26269358237600003/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,273062899099/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,28343221582199997/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,59075136132899997/10000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,307319145507/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,153678085989/25000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,307393198449/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,15392707338950003/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,7707877377725003/1250000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,15599795529950003/2500000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,315676726089/50000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,12678925218719997/2000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,6365390696939997/1000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,13228438979619997/2000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,171576207067/25000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,14396323254279997/2000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,7533274971599997/1000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,9519862559999997/1250000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,38492525621999991/5000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,99992525621999991/10000000000000,True
+annual_subgroup,Praha,0.3,3/10,True,False,linked_baseline_interval,12300,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,268023849/3125000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,268023849/1562500,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,974777624750001/1250000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,867568085150001/625000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,2315758154050001/1250000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,14481900689/6250000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,14482818189/6250000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,14483735689/6250000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,77396010667/25000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,48428539289/12500000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,48430374289/12500000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,48432209289/12500000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,49810962229/12500000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,51189715169/12500000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,51191550169/12500000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,51193385169/12500000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,204943385169/25000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,fixed_reference,12300,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,315317951659999/500000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,315317951659999/250000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,894593979219999/500000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,14481900689/6250000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,5993686987199997/2500000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,3097306849399997/1250000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,919482208287499/312500000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,851710163379999/250000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,8556553987199999/2500000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,1074500792575001/312500000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,10503027778299999/2500000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,1241004921599999/250000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,12410783215999993/2500000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,3102879303999999/625000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,12686900803999993/2500000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,1296228439199999/250000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,12963018391999993/2500000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,3240938097999999/625000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,6943798562449999/1250000000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,74057209289/12500000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,227807209289/25000000,True
+annual_subgroup,Praha,0.4,2/5,True,False,linked_baseline_interval,12300,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,1368693481350003/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,1368693481350003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,5102822100150003/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,9335321547/6250000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,9749332874250003/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,6015204255450003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,12030959010900009/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,3007877377725003/1250000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,6886412481075003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,77570702067/25000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,77573454567/25000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,77576207067/25000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,368688032001/100000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,213535617867/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,213541122867/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,213546627867/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,217682886687/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,221819145507/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,221824650507/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,221830155507/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,751330155507/100000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,fixed_reference,10590,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,1368693481350003/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,1368693481350003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,2097937458450003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,2827181435550003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,6561310054350003/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,9335321547/6250000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,44633725959/25000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,5192616573/2500000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,11207820828450003/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,6015204255450003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,6744448232550003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,7473692209650003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,31241742656900009/10000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,16294358237600003/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,34725474559400003/10000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,92155581609/25000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,9821906458175003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,5214127377725003/1250000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,10759606015400003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,221819145507/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,232262261229/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,242705376951/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,97221558217/20000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,121701207067/25000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,19775652749/4000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,250988904591/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,25099991459100003/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,12550546229550003/2500000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,27640377622900003/5000000000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,301796627867/50000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,831296627867/100000000,True
+annual_subgroup,Brno,0.3,3/10,True,False,linked_baseline_interval,10590,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,3794400689/12500000,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,3794400689/6250000,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,34642340667/25000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,27053539289/12500000,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,28434127229/12500000,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,29814715169/12500000,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,29816550169/12500000,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,29818385169/12500000,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,162193385169/25000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,fixed_reference,10590,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,290219241874999/625000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,290219241874999/312500000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,2681227058599997/2500000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,1520350091100001/1250000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,42019441497/25000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,2681594058599999/1250000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,3654830954149999/1250000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,4628067849699999/1250000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,9256869699399999/2500000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,46288018497/12500000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,9532987287399999/2500000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,4904185437699999/1250000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,18141685437699999/2500000000000,True
+annual_subgroup,Brno,0.4,2/5,True,False,linked_baseline_interval,10590,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,710321547/12500000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,710321547/6250000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,2849332874250003/5000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,2565204255450003/2500000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,6872274462150003/5000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,43070702067/25000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,43073454567/25000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,43076207067/25000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,230688032001/100000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,144535617867/50000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,144541122867/50000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,144546627867/50000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,148682886687/50000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,152819145507/50000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,152824650507/50000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,152830155507/50000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,613330155507/100000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,fixed_reference,9210,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,945953854979997/2000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,945953854979997/1000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,2668781937659997/2000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,43070702067/25000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,17906060961599991/10000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,9291920548199991/5000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,2758446624862497/1250000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,2555130490139997/1000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,25582161961599997/10000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,3201627377725003/1250000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,31421583334899997/10000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,3723014764799997/1000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,37232349647999979/10000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,9308637911999997/2500000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,38060702411999979/10000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,3888685317599997/1000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,38889055175999979/10000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,9722814293999997/2500000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,20787645687349997/5000000000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,221296627867/50000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,681796627867/100000000,True
+annual_subgroup,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,9210,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,fixed_reference,9803539289/25000000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,fixed_reference,9803539289/12500000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,fixed_reference,11184127229/12500000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,fixed_reference,12564715169/12500000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,fixed_reference,127689715169/25000000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,fixed_reference,9210,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,19461067911/25000000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,19461067911/12500000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,20841655851/12500000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,22222243791/12500000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,137347243791/25000000,True
+annual_subgroup,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,9210,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,915204255450003/5000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,915204255450003/2500000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,3572274462150003/5000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,26570702067/25000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,164677022001/100000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,111535617867/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,111541122867/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,111546627867/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,115682886687/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,119819145507/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,119824650507/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,119830155507/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,547330155507/100000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,fixed_reference,8550,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,4561050273300003/10000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,4561050273300003/5000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,2322704887049997/2500000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,945953854979997/1000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,6387275725349991/5000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,8044782175799997/5000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,4334175680999997/2500000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,9291920548199991/5000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,2758446624862497/1250000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,2555130490139997/1000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,5332411599959997/2000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,143005819311/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,147147583131/50000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,6665966427419997/2000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,3723014764799997/1000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,37232349647999979/10000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,9308637911999997/2500000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,38060702411999979/10000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,3888685317599997/1000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,12438685317599997/2000000000000,True
+annual_subgroup,Pardubice,0.3,3/10,True,False,linked_baseline_interval,8550,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,fixed_reference,1553539289/25000000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,fixed_reference,1553539289/12500000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,fixed_reference,2934127229/12500000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,fixed_reference,4314715169/12500000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,fixed_reference,111189715169/25000000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,fixed_reference,8550,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,linked_baseline_interval,19461067911/25000000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,linked_baseline_interval,19461067911/12500000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,linked_baseline_interval,20841655851/12500000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,linked_baseline_interval,22222243791/12500000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,linked_baseline_interval,129097243791/25000000,True
+annual_subgroup,Pardubice,0.4,2/5,True,False,linked_baseline_interval,8550,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,540204255450003/5000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,540204255450003/2500000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,2822274462150003/5000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,22820702067/25000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,149677022001/100000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,104035617867/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,104041122867/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,104046627867/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,108182886687/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,112319145507/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,112324650507/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,112330155507/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,532330155507/100000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,fixed_reference,8400,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,4561050273300003/10000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,4561050273300003/5000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,126058324491/100000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,8044782175799997/5000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,10964492862449997/5000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,13884203549099997/5000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,27770609098199997/10000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,28598961862199997/10000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,14712556313099997/5000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,29427314626199997/10000000000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,147147583131/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,153597105499/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,160046627867/50000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,580046627867/100000000,True
+annual_subgroup,Zlín,0.3,3/10,True,False,linked_baseline_interval,8400,True
+annual_subgroup,Zlín,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Zlín,0.4,2/5,True,False,fixed_reference,2439715169/25000000,True
+annual_subgroup,Zlín,0.4,2/5,True,False,fixed_reference,2439715169/12500000,True
+annual_subgroup,Zlín,0.4,2/5,True,False,fixed_reference,107439715169/25000000,True
+annual_subgroup,Zlín,0.4,2/5,True,False,fixed_reference,8400,True
+annual_subgroup,Zlín,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Zlín,0.4,2/5,True,False,linked_baseline_interval,68937647/625000,True
+annual_subgroup,Zlín,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_subgroup,Zlín,0.4,2/5,True,False,linked_baseline_interval,2693937647/625000,True
+annual_subgroup,Zlín,0.4,2/5,True,False,linked_baseline_interval,8400,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,15204255450003/5000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,15204255450003/2500000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,1772274462150003/5000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,17570702067/25000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,128677022001/100000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,93535617867/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,93541122867/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,93546627867/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,97682886687/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,101819145507/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,101824650507/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,101830155507/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,511330155507/100000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,fixed_reference,8190,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,17570702067/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,17570702067/25000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,8075190686700003/10000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,4561050273300003/5000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,126058324491/100000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,8044782175799997/5000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,10964492862449997/5000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,13884203549099997/5000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,27770609098199997/10000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,28598961862199997/10000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,14712556313099997/5000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,29427314626199997/10000000000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,147147583131/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,161297105499/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,175446627867/50000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,584946627867/100000000,True
+annual_subgroup,Plzeň,0.3,3/10,True,False,linked_baseline_interval,8190,True
+annual_subgroup,Plzeň,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Plzeň,0.4,2/5,True,False,fixed_reference,4095,True
+annual_subgroup,Plzeň,0.4,2/5,True,False,fixed_reference,8190,True
+annual_subgroup,Plzeň,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Plzeň,0.4,2/5,True,False,linked_baseline_interval,68937647/625000,True
+annual_subgroup,Plzeň,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_subgroup,Plzeň,0.4,2/5,True,False,linked_baseline_interval,2628312647/625000,True
+annual_subgroup,Plzeň,0.4,2/5,True,False,linked_baseline_interval,8190,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,16820702067/50000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,16820702067/25000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,125677022001/100000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,92035617867/50000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,96177381687/50000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,100319145507/50000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,100324650507/50000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,100330155507/50000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,508330155507/100000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,fixed_reference,8160,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,870657725624997/2500000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,8043681175799991/10000000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,4561050273300003/5000000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,126058324491/100000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,8044782175799997/5000000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,10964492862449997/5000000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,13884203549099997/5000000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,27770609098199997/10000000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,28598961862199997/10000000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,14712556313099997/5000000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,55512556313099997/10000000000000,True
+annual_subgroup,Jihlava,0.3,3/10,True,False,linked_baseline_interval,8160,True
+annual_subgroup,Jihlava,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Jihlava,0.4,2/5,True,False,fixed_reference,4080,True
+annual_subgroup,Jihlava,0.4,2/5,True,False,fixed_reference,8160,True
+annual_subgroup,Jihlava,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Jihlava,0.4,2/5,True,False,linked_baseline_interval,68937647/625000,True
+annual_subgroup,Jihlava,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_subgroup,Jihlava,0.4,2/5,True,False,linked_baseline_interval,2618937647/625000,True
+annual_subgroup,Jihlava,0.4,2/5,True,False,linked_baseline_interval,8160,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,14945702067/50000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,14945702067/25000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,118177022001/100000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,88285617867/50000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,92427381687/50000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,96569145507/50000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,96574650507/50000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,96580155507/50000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,500830155507/100000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,fixed_reference,8085,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,870657725624997/2500000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,8043681175799991/10000000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,4561050273300003/5000000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,126058324491/100000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,8044782175799997/5000000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,10964492862449997/5000000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,13884203549099997/5000000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,27770609098199997/10000000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,28598961862199997/10000000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,14712556313099997/5000000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,55137556313099997/10000000000000,True
+annual_subgroup,Olomouc,0.3,3/10,True,False,linked_baseline_interval,8085,True
+annual_subgroup,Olomouc,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Olomouc,0.4,2/5,True,False,fixed_reference,8085/2,True
+annual_subgroup,Olomouc,0.4,2/5,True,False,fixed_reference,8085,True
+annual_subgroup,Olomouc,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Olomouc,0.4,2/5,True,False,linked_baseline_interval,68937647/625000,True
+annual_subgroup,Olomouc,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_subgroup,Olomouc,0.4,2/5,True,False,linked_baseline_interval,2595500147/625000,True
+annual_subgroup,Olomouc,0.4,2/5,True,False,linked_baseline_interval,8085,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,11570702067/50000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,11570702067/25000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,104677022001/100000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,81535617867/50000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,85677381687/50000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,89819145507/50000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,89824650507/50000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,89830155507/50000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,487330155507/100000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,fixed_reference,7950,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,870657725624997/2500000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,8043681175799991/10000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,4561050273300003/5000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,2322704887049997/2500000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,945953854979997/1000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,6387275725349991/5000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,8044782175799997/5000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,4334175680999997/2500000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,9291920548199991/5000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,2758446624862497/1250000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,2555130490139997/1000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,5332411599959997/2000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,6500295874619997/2000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,3723014764799997/1000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,3805850041199997/1000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,3888685317599997/1000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,11838685317599997/2000000000000,True
+annual_subgroup,Liberec,0.3,3/10,True,False,linked_baseline_interval,7950,True
+annual_subgroup,Liberec,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Liberec,0.4,2/5,True,False,fixed_reference,3975,True
+annual_subgroup,Liberec,0.4,2/5,True,False,fixed_reference,7950,True
+annual_subgroup,Liberec,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Liberec,0.4,2/5,True,False,linked_baseline_interval,19461067911/25000000,True
+annual_subgroup,Liberec,0.4,2/5,True,False,linked_baseline_interval,19461067911/12500000,True
+annual_subgroup,Liberec,0.4,2/5,True,False,linked_baseline_interval,20841655851/12500000,True
+annual_subgroup,Liberec,0.4,2/5,True,False,linked_baseline_interval,22222243791/12500000,True
+annual_subgroup,Liberec,0.4,2/5,True,False,linked_baseline_interval,121597243791/25000000,True
+annual_subgroup,Liberec,0.4,2/5,True,False,linked_baseline_interval,7950,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,5570702067/50000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,5570702067/25000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,80677022001/100000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,69535617867/50000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,73677381687/50000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,77819145507/50000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,77824650507/50000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,77830155507/50000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,463330155507/100000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,fixed_reference,7710,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,870657725624997/2500000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,8043681175799991/10000000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,4561050273300003/5000000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,126058324491/100000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,8044782175799997/5000000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,10964492862449997/5000000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,13884203549099997/5000000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,27770609098199997/10000000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,28598961862199997/10000000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,14712556313099997/5000000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,53262556313099997/10000000000000,True
+annual_subgroup,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,7710,True
+annual_subgroup,České Budějovice,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,České Budějovice,0.4,2/5,True,False,fixed_reference,3855,True
+annual_subgroup,České Budějovice,0.4,2/5,True,False,fixed_reference,7710,True
+annual_subgroup,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,68937647/625000,True
+annual_subgroup,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_subgroup,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,2478312647/625000,True
+annual_subgroup,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,7710,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,fixed_reference,35035617867/100000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,fixed_reference,35035617867/50000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,fixed_reference,39177381687/50000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,fixed_reference,43319145507/50000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,fixed_reference,394319145507/100000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,fixed_reference,7020,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,870657725624997/2500000000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,1600585397287497/1250000000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,2330513068949997/1250000000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,2434057164449997/1250000000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,2537601259949997/1250000000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,11312601259949997/2500000000000,True
+annual_subgroup,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,7020,True
+annual_subgroup,Karlovy Vary,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Karlovy Vary,0.4,2/5,True,False,fixed_reference,3510,True
+annual_subgroup,Karlovy Vary,0.4,2/5,True,False,fixed_reference,7020,True
+annual_subgroup,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,3510,True
+annual_subgroup,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,7020,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,fixed_reference,18535617867/100000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,fixed_reference,18535617867/50000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,fixed_reference,22677381687/50000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,fixed_reference,26819145507/50000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,fixed_reference,361319145507/100000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,fixed_reference,6690,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,linked_baseline_interval,58383203733/100000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,linked_baseline_interval,58383203733/50000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,linked_baseline_interval,62524967553/50000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,linked_baseline_interval,66666731373/50000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,linked_baseline_interval,401166731373/100000000,True
+annual_subgroup,Ostrava,0.3,3/10,True,False,linked_baseline_interval,6690,True
+annual_subgroup,Ostrava,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Ostrava,0.4,2/5,True,False,fixed_reference,3345,True
+annual_subgroup,Ostrava,0.4,2/5,True,False,fixed_reference,6690,True
+annual_subgroup,Ostrava,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Ostrava,0.4,2/5,True,False,linked_baseline_interval,3345,True
+annual_subgroup,Ostrava,0.4,2/5,True,False,linked_baseline_interval,6690,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,0,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,7319145507/100000000,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,7319145507/50000000,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,322319145507/100000000,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,6300,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,58383203733/100000000,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,58383203733/50000000,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,62524967553/50000000,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,66666731373/50000000,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,381666731373/100000000,True
+annual_subgroup,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,6300,True
+annual_subgroup,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,0,True
+annual_subgroup,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,3150,True
+annual_subgroup,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,6300,True
+annual_subgroup,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_subgroup,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,3150,True
+annual_subgroup,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,6300,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,8730454527/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,8730454527/25000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,3689006998499997/5000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,2815961545799997/2500000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,16920411054300009/10000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,2257697592540003/1000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,4899005428920003/2000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,132065391819/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,52828358727600009/20000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,26415280363800009/10000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,58451794839000009/20000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,20022821547/6250000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,9149941687125003/2500000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,5145377377725003/1250000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,10723352408850003/2500000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,44623800249/10000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,17849960499600003/4000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,8925200449800003/2000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,18550856615160003/4000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,120320702067/25000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,539688032001/100000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,299046627867/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,601658649357/100000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,30261202149/5000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,30261752649/5000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,30262303149/5000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,609942176997/100000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,307319145507/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,922319145507/100000000,True
+annual_combined,Praha,0.3,3/10,True,False,fixed_reference,12300,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,8730454527/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,8730454527/25000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,4327939869/10000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,6454622409/12500000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,4106886027599997/5000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,2815961545799997/2500000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,3024901060349997/2500000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,3233840574899997/2500000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,9837110165849997/5000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,132065391819/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,13624418211/5000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,140422972401/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,300605544777/100000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,20022821547/6250000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,164361362667/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,84270076479/25000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,179521076649/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,9525100017/2500000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,8117737599340003/2000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,4307697592540003/1000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,8937229229080003/2000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,231476581827/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,93210596729200009/20000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,46915280363800009/10000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,96715077307000009/20000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,62249746179/12500000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,53243120053799997/10000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,28343221582199997/5000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,59075136132899997/10000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,307319145507/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,15390856015400003/2500000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,7707877377725003/1250000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,15482117429525003/2500000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,38871200259/6250000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,626646328161/100000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,315676726089/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,25652269493360003/4000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,13025200449800003/2000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,28091750392999997/4000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,7533274971599997/1000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,15564207528939997/2000000000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,401546627867/50000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,1016546627867/100000000,True
+annual_combined,Praha,0.3,3/10,True,False,linked_baseline_interval,12300,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,268023849/3125000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,268023849/1562500,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,25267191207/25000000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,4624600083/2500000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,1849986833200001/1000000000000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,925066816600001/500000000000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,2083618871720001/1000000000000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,14481900689/6250000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,77396010667/25000000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,48432209289/12500000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,98052883119/25000000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,4962067383/1250000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,4962250883/1250000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,4962434383/1250000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,100814058999/25000000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,51189715169/12500000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,204939715169/25000000,True
+annual_combined,Praha,0.4,2/5,True,False,fixed_reference,12300,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,127870081279999/500000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,127870081279999/250000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,221594016469999/250000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,315317951659999/250000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,10390846337599987/5000000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,7237666820999997/2500000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,14586608262199987/5000000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,734894144119999/250000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,793302153749999/250000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,851710163379999/250000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,8556553987199999/2500000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,1074500792575001/312500000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,2466011092975001/625000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,3478775751/781250,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,112512958573/25000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,56852546557/12500000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,2401898543559999/500000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,1264847612419999/250000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,1280538025809999/250000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,1296228439199999/250000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,2777372624979999/500000000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,74057209289/12500000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,227807209289/25000000,True
+annual_combined,Praha,0.4,2/5,True,False,linked_baseline_interval,12300,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,46565391819/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,46565391819/50000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,24249592839/20000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,9335321547/6250000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,4874941687125003/2500000000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,3007877377725003/1250000000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,6448352408850003/2500000000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,27523800249/10000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,11009960499600003/4000000000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,5505200449800003/2000000000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,11710856615160003/4000000000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,77570702067/25000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,368688032001/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,213546627867/50000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,430658649357/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,21711202149/5000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,21711752649/5000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,21712303149/5000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,438942176997/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,221819145507/50000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,751319145507/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,fixed_reference,10590,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,1942365593099997/5000000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,1942365593099997/2500000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,4270635184049997/5000000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,46565391819/50000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,24249592839/20000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,9335321547/6250000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,212301573621/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,27523800249/10000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,14355743271900009/5000000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,7474793209650009/2500000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,15231863416350009/5000000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,77570702067/25000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,8587389754725003/2500000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,4708854651375003/1250000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,10136655188625003/2500000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,21711202149/5000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,438931166997/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,221819145507/50000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,23227327122900003/5000000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,12136369847550003/2500000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,12225779938125003/2500000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,12315190028700003/2500000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,26394475969350003/5000000000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,281585718813/50000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,566725821249/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,71285025609/12500000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,574987328889/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,289847226453/50000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,819347226453/100000000,True
+annual_combined,Brno,0.3,3/10,True,False,linked_baseline_interval,10590,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,349600083/5000000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,349600083/2500000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,9336801793/25000000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,3794400689/6250000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,34646010667/25000000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,27057209289/12500000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,55302883119/25000000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,2824567383/1250000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,2824750883/1250000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,2824934383/1250000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,58064058999/25000000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,29814715169/12500000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,162189715169/25000000,True
+annual_combined,Brno,0.4,2/5,True,False,fixed_reference,10590,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,144199217799999/625000000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,144199217799999/312500000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,217209229837499/312500000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,290219241874999/312500000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,548430147524999/312500000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,806641053174999/312500000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,826254069912499/312500000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,845867086649999/312500000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,2003067549074999/625000000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,46288018497/12500000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,18753634307/5000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,23740076519/6250000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,96599862327/25000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,49119709289/12500000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,181494709289/25000000,True
+annual_combined,Brno,0.4,2/5,True,False,linked_baseline_interval,10590,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,710321547/12500000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,710321547/6250000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,74301573621/100000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,13723800249/10000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,5489960499600003/4000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,2745200449800003/2000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,6190856615160003/4000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,43070702067/25000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,230688032001/100000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,144546627867/50000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,292658649357/100000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,14811202149/5000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,14811752649/5000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,14812303149/5000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,300942176997/100000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,152819145507/50000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,613319145507/100000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,fixed_reference,9210,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,383610243839997/2000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,383610243839997/1000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,664782049409997/1000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,945953854979997/1000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,31172539012799961/20000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,21713000462999991/10000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,43759824786599961/20000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,2204682432359997/1000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,2379906461249997/1000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,2555130490139997/1000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,25582161961599997/10000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,3201627377725003/1250000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,7376158278925003/2500000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,10436327253/3125000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,337538875719/100000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,170557639671/50000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,7205695630679997/2000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,3794542837259997/1000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,3841614077429997/1000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,3888685317599997/1000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,8314617874939997/2000000000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,221296627867/50000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,681796627867/100000000,True
+annual_combined,Hradec Králové,0.3,3/10,True,False,linked_baseline_interval,9210,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,fixed_reference,1099567383/2500000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,fixed_reference,1099567383/1250000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,fixed_reference,23560388999/25000000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,fixed_reference,12564715169/12500000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,fixed_reference,127689715169/25000000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,fixed_reference,9210,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,233485238519999/1000000000000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,233485238519999/500000000000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,646622687559999/500000000000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,1059760136599999/500000000000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,1091140963379999/500000000000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,1122521790159999/500000000000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,5727521790159999/1000000000000,True
+annual_combined,Hradec Králové,0.4,2/5,True,False,linked_baseline_interval,9210,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,7123800249/20000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,7123800249/10000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,88760405379/100000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,26570702067/25000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,164688032001/100000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,111546627867/50000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,226658649357/100000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,11511202149/5000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,11511752649/5000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,11512303149/5000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,234942176997/100000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,119819145507/50000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,547319145507/100000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,fixed_reference,8550,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,383610243839997/2000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,383610243839997/1000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,664782049409997/1000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,945953854979997/1000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,31172539012799961/20000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,21713000462999991/10000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,43759824786599961/20000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,2204682432359997/1000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,2379906461249997/1000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,2555130490139997/1000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,5332411599959997/2000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,56260902921/20000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,71220229557/25000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,154710847581/50000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,10436327253/3125000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,7134167558219997/2000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,3794542837259997/1000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,3841614077429997/1000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,3888685317599997/1000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,12438685317599997/2000000000000,True
+annual_combined,Pardubice,0.3,3/10,True,False,linked_baseline_interval,8550,True
+annual_combined,Pardubice,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Pardubice,0.4,2/5,True,False,fixed_reference,274567383/2500000,True
+annual_combined,Pardubice,0.4,2/5,True,False,fixed_reference,274567383/1250000,True
+annual_combined,Pardubice,0.4,2/5,True,False,fixed_reference,7060388999/25000000,True
+annual_combined,Pardubice,0.4,2/5,True,False,fixed_reference,4314715169/12500000,True
+annual_combined,Pardubice,0.4,2/5,True,False,fixed_reference,111189715169/25000000,True
+annual_combined,Pardubice,0.4,2/5,True,False,fixed_reference,8550,True
+annual_combined,Pardubice,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Pardubice,0.4,2/5,True,False,linked_baseline_interval,274567383/2500000,True
+annual_combined,Pardubice,0.4,2/5,True,False,linked_baseline_interval,274567383/1250000,True
+annual_combined,Pardubice,0.4,2/5,True,False,linked_baseline_interval,7060388999/25000000,True
+annual_combined,Pardubice,0.4,2/5,True,False,linked_baseline_interval,4314715169/12500000,True
+annual_combined,Pardubice,0.4,2/5,True,False,linked_baseline_interval,111189715169/25000000,True
+annual_combined,Pardubice,0.4,2/5,True,False,linked_baseline_interval,8550,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,5623800249/20000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,5623800249/10000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,73760405379/100000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,22820702067/25000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,149688032001/100000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,104046627867/50000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,211658649357/100000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,10761202149/5000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,10761752649/5000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,10762303149/5000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,219942176997/100000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,112319145507/50000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,532319145507/100000000,True
+annual_combined,Zlín,0.3,3/10,True,False,fixed_reference,8400,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,5623800249/20000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,5623800249/10000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,73760405379/100000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,22820702067/25000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,19156678203/12500000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,10761202149/5000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,219931166997/100000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,112319145507/50000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,125591600499/50000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,56260902921/20000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,71220229557/25000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,302487086981/100000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,160046627867/50000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,580046627867/100000000,True
+annual_combined,Zlín,0.3,3/10,True,False,linked_baseline_interval,8400,True
+annual_combined,Zlín,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Zlín,0.4,2/5,True,False,fixed_reference,87067383/2500000,True
+annual_combined,Zlín,0.4,2/5,True,False,fixed_reference,87067383/1250000,True
+annual_combined,Zlín,0.4,2/5,True,False,fixed_reference,3310388999/25000000,True
+annual_combined,Zlín,0.4,2/5,True,False,fixed_reference,2439715169/12500000,True
+annual_combined,Zlín,0.4,2/5,True,False,fixed_reference,107439715169/25000000,True
+annual_combined,Zlín,0.4,2/5,True,False,fixed_reference,8400,True
+annual_combined,Zlín,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Zlín,0.4,2/5,True,False,linked_baseline_interval,1188464541/25000000,True
+annual_combined,Zlín,0.4,2/5,True,False,linked_baseline_interval,1188464541/12500000,True
+annual_combined,Zlín,0.4,2/5,True,False,linked_baseline_interval,3945970421/25000000,True
+annual_combined,Zlín,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_combined,Zlín,0.4,2/5,True,False,linked_baseline_interval,2693937647/625000,True
+annual_combined,Zlín,0.4,2/5,True,False,linked_baseline_interval,8400,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,3523800249/20000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,3523800249/10000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,52760405379/100000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,17570702067/25000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,128688032001/100000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,93546627867/50000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,190658649357/100000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,9711202149/5000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,9711752649/5000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,9712303149/5000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,198942176997/100000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,101819145507/50000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,511319145507/100000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,fixed_reference,8190,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,3523800249/20000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,3523800249/10000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,9145034360399991/20000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,5621234111399991/10000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,12649514938199991/20000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,17570702067/25000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,25236800711999991/20000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/10000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,37630924183199991/20000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,9711202149/5000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,198931166997/100000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,101819145507/50000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,42076829564399991/20000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,21713000462999991/10000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,49485811561199991/20000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,56260902921/20000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,71220229557/25000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,154710847581/50000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,10436327253/3125000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,67503371143799991/20000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,34107123934199991/10000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,34577836335899991/10000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,35048548737599991/10000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,116948548737599991/20000000000000,True
+annual_combined,Plzeň,0.3,3/10,True,False,linked_baseline_interval,8190,True
+annual_combined,Plzeň,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Plzeň,0.4,2/5,True,False,fixed_reference,4095,True
+annual_combined,Plzeň,0.4,2/5,True,False,fixed_reference,8190,True
+annual_combined,Plzeň,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Plzeň,0.4,2/5,True,False,linked_baseline_interval,1188464541/25000000,True
+annual_combined,Plzeň,0.4,2/5,True,False,linked_baseline_interval,1188464541/12500000,True
+annual_combined,Plzeň,0.4,2/5,True,False,linked_baseline_interval,3945970421/25000000,True
+annual_combined,Plzeň,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_combined,Plzeň,0.4,2/5,True,False,linked_baseline_interval,2628312647/625000,True
+annual_combined,Plzeň,0.4,2/5,True,False,linked_baseline_interval,8190,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,3223800249/20000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,3223800249/10000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,49760405379/100000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,16820702067/25000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,125688032001/100000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,92046627867/50000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,187658649357/100000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,9561202149/5000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,9561752649/5000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,9562303149/5000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,195942176997/100000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,100319145507/50000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,508319145507/100000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,fixed_reference,8160,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,432597653399997/2500000000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,432597653399997/1250000000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,651627689512497/1250000000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,1645290442574997/1250000000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,2419923159524997/1250000000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,2478762209737497/1250000000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,2537601259949997/1250000000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,6009202647224997/2500000000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,56260902921/20000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,71220229557/25000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,302487086981/100000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,160046627867/50000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,568046627867/100000000,True
+annual_combined,Jihlava,0.3,3/10,True,False,linked_baseline_interval,8160,True
+annual_combined,Jihlava,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Jihlava,0.4,2/5,True,False,fixed_reference,4080,True
+annual_combined,Jihlava,0.4,2/5,True,False,fixed_reference,8160,True
+annual_combined,Jihlava,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Jihlava,0.4,2/5,True,False,linked_baseline_interval,1188464541/25000000,True
+annual_combined,Jihlava,0.4,2/5,True,False,linked_baseline_interval,1188464541/12500000,True
+annual_combined,Jihlava,0.4,2/5,True,False,linked_baseline_interval,3945970421/25000000,True
+annual_combined,Jihlava,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_combined,Jihlava,0.4,2/5,True,False,linked_baseline_interval,2618937647/625000,True
+annual_combined,Jihlava,0.4,2/5,True,False,linked_baseline_interval,8160,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,2473800249/20000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,2473800249/10000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,42260405379/100000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,14945702067/25000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,118188032001/100000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,88296627867/50000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,180158649357/100000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,9186202149/5000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,9186752649/5000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,9187303149/5000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,188442176997/100000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,96569145507/50000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,500819145507/100000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,fixed_reference,8085,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,432597653399997/2500000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,432597653399997/1250000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,9082015338599967/20000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,5621234111399991/10000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,12586495916399967/20000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,25173781690199967/20000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,18208519885199991/10000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,37567905161399967/20000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,2419923159524997/1250000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,2478762209737497/1250000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,2537601259949997/1250000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,42013810542599967/20000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,21713000462999991/10000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,49485811561199991/20000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,56260902921/20000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,71220229557/25000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,154710847581/50000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,10436327253/3125000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,67503371143799991/20000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,34107123934199991/10000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,34577836335899991/10000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,35048548737599991/10000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,115898548737599991/20000000000000,True
+annual_combined,Olomouc,0.3,3/10,True,False,linked_baseline_interval,8085,True
+annual_combined,Olomouc,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Olomouc,0.4,2/5,True,False,fixed_reference,8085/2,True
+annual_combined,Olomouc,0.4,2/5,True,False,fixed_reference,8085,True
+annual_combined,Olomouc,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Olomouc,0.4,2/5,True,False,linked_baseline_interval,1188464541/25000000,True
+annual_combined,Olomouc,0.4,2/5,True,False,linked_baseline_interval,1188464541/12500000,True
+annual_combined,Olomouc,0.4,2/5,True,False,linked_baseline_interval,3945970421/25000000,True
+annual_combined,Olomouc,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_combined,Olomouc,0.4,2/5,True,False,linked_baseline_interval,2595500147/625000,True
+annual_combined,Olomouc,0.4,2/5,True,False,linked_baseline_interval,8085,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,1123800249/20000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,1123800249/10000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,28760405379/100000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,11570702067/25000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,104688032001/100000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,81546627867/50000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,166658649357/100000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,8511202149/5000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,8511752649/5000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,8512303149/5000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,174942176997/100000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,89819145507/50000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,487319145507/100000000,True
+annual_combined,Liberec,0.3,3/10,True,False,fixed_reference,7950,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,432597653399997/2500000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,432597653399997/1250000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,3648441832799973/10000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,383610243839997/1000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,5400682121699973/10000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,8212400177399973/10000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,945953854979997/1000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,31172539012799961/20000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,21713000462999991/10000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,43759824786599961/20000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,2204682432359997/1000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,2379906461249997/1000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,2555130490139997/1000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,5332411599959997/2000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,56260902921/20000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,71220229557/25000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,154710847581/50000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,10436327253/3125000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,7134167558219997/2000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,3794542837259997/1000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,3841614077429997/1000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,3888685317599997/1000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,11838685317599997/2000000000000,True
+annual_combined,Liberec,0.3,3/10,True,False,linked_baseline_interval,7950,True
+annual_combined,Liberec,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Liberec,0.4,2/5,True,False,fixed_reference,3975,True
+annual_combined,Liberec,0.4,2/5,True,False,fixed_reference,7950,True
+annual_combined,Liberec,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Liberec,0.4,2/5,True,False,linked_baseline_interval,1188464541/25000000,True
+annual_combined,Liberec,0.4,2/5,True,False,linked_baseline_interval,1188464541/12500000,True
+annual_combined,Liberec,0.4,2/5,True,False,linked_baseline_interval,3945970421/25000000,True
+annual_combined,Liberec,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_combined,Liberec,0.4,2/5,True,False,linked_baseline_interval,2553312647/625000,True
+annual_combined,Liberec,0.4,2/5,True,False,linked_baseline_interval,7950,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,5570702067/50000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,5570702067/25000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,10531678203/12500000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,7311202149/5000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,7311752649/5000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,7312303149/5000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,150942176997/100000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,77819145507/50000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,463319145507/100000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,fixed_reference,7710,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,432597653399997/2500000000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,432597653399997/1250000000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,651627689512497/1250000000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,1645290442574997/1250000000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,2419923159524997/1250000000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,2478762209737497/1250000000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,2537601259949997/1250000000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,6009202647224997/2500000000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,138864055491/50000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,524364055491/100000000,True
+annual_combined,České Budějovice,0.3,3/10,True,False,linked_baseline_interval,7710,True
+annual_combined,České Budějovice,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,České Budějovice,0.4,2/5,True,False,fixed_reference,3855,True
+annual_combined,České Budějovice,0.4,2/5,True,False,fixed_reference,7710,True
+annual_combined,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,1188464541/25000000,True
+annual_combined,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,1188464541/12500000,True
+annual_combined,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,3945970421/25000000,True
+annual_combined,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,68937647/312500,True
+annual_combined,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,2478312647/625000,True
+annual_combined,České Budějovice,0.4,2/5,True,False,linked_baseline_interval,7710,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,fixed_reference,3861202149/10000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,fixed_reference,3861202149/5000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,fixed_reference,81931166997/100000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,fixed_reference,43319145507/50000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,fixed_reference,394319145507/100000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,fixed_reference,7020,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,432597653399997/2500000000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,432597653399997/1250000000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,651627689512497/1250000000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,870657725624997/1250000000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,1645290442574997/1250000000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,2419923159524997/1250000000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,2478762209737497/1250000000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,2537601259949997/1250000000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,11312601259949997/2500000000000,True
+annual_combined,Karlovy Vary,0.3,3/10,True,False,linked_baseline_interval,7020,True
+annual_combined,Karlovy Vary,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Karlovy Vary,0.4,2/5,True,False,fixed_reference,3510,True
+annual_combined,Karlovy Vary,0.4,2/5,True,False,fixed_reference,7020,True
+annual_combined,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,1565371339/25000000,True
+annual_combined,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,1565371339/12500000,True
+annual_combined,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,89315371339/25000000,True
+annual_combined,Karlovy Vary,0.4,2/5,True,False,linked_baseline_interval,7020,True
+annual_combined,Ostrava,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Ostrava,0.3,3/10,True,False,fixed_reference,2211202149/10000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,fixed_reference,2211202149/5000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,fixed_reference,48931166997/100000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,fixed_reference,26819145507/50000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,fixed_reference,361319145507/100000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,fixed_reference,6690,True
+annual_combined,Ostrava,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Ostrava,0.3,3/10,True,False,linked_baseline_interval,700455715559997/4000000000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,linked_baseline_interval,700455715559997/2000000000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,linked_baseline_interval,1939868062679997/2000000000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,linked_baseline_interval,3179280409799997/2000000000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,linked_baseline_interval,3273422890139997/2000000000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,linked_baseline_interval,3367565370479997/2000000000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,linked_baseline_interval,16747565370479997/4000000000000,True
+annual_combined,Ostrava,0.3,3/10,True,False,linked_baseline_interval,6690,True
+annual_combined,Ostrava,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Ostrava,0.4,2/5,True,False,fixed_reference,3345,True
+annual_combined,Ostrava,0.4,2/5,True,False,fixed_reference,6690,True
+annual_combined,Ostrava,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Ostrava,0.4,2/5,True,False,linked_baseline_interval,3345,True
+annual_combined,Ostrava,0.4,2/5,True,False,linked_baseline_interval,6690,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,0,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,261202149/10000000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,261202149/5000000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,9931166997/100000000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,7319145507/50000000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,322319145507/100000000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,fixed_reference,6300,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,0,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,3565393623/100000000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,3565393623/50000000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,11837911263/100000000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,206812941/1250000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,8081812941/2500000,True
+annual_combined,Ústí nad Labem,0.3,3/10,True,False,linked_baseline_interval,6300,True
+annual_combined,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,0,True
+annual_combined,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,3150,True
+annual_combined,Ústí nad Labem,0.4,2/5,True,False,fixed_reference,6300,True
+annual_combined,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,0,True
+annual_combined,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,3150,True
+annual_combined,Ústí nad Labem,0.4,2/5,True,False,linked_baseline_interval,6300,True

@@ -1,0 +1,25 @@
+mf:
+  source_id: mf_2025
+  sheet: Cenové mapy nájemného
+  header_row: 1
+  data_start_row: 2
+  expected_columns: 43
+  region: A
+  cadastral_name: B
+  municipality_name: C
+  source_geo_id: D
+  source_geo_id_header: Kód obce
+  geography_rule: 'B nonblank: cadastral territory, D is cadastral code; B blank: municipality, D is municipality code'
+  building_type: existing_reference
+  classes:
+    1: {class_column: E, rent_column: F, lo_column: G, hi_column: H}
+    2: {class_column: O, rent_column: P, lo_column: Q, hi_column: R}
+    3: {class_column: Y, rent_column: Z, lo_column: AA, hi_column: AB}
+    4: {class_column: AI, rent_column: AJ, lo_column: AK, hi_column: AL}
+  rent_header: Nájemné referenčního bytu za m² v Kč za 1 měsíc
+  area_note: 'Basic-information C33:G48 reports regional listing-area medians, not local reference areas or feasible ranges; reference_area_m2 remains null.'
+ispv:
+  source_id: ispv
+  array: polozky
+  category: VEK
+  quantiles: {diferenciaceD1: 0.10, diferenciaceQ1: 0.25, median: 0.50, diferenciaceQ3: 0.75, diferenciaceD9: 0.90}

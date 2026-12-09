@@ -1,0 +1,44 @@
+[
+  {
+    "source_id": "mf_2025-11-15_Cenova-mapa_v02",
+    "url": "https://mf.gov.cz/assets/attachments/2025-11-15_Cenova-mapa_v02.xlsx",
+    "role": "MF historical release; vintage unclassified pending workbook audit",
+    "status": "ok",
+    "path": "panel_work/raw/mf_2025-11-15_Cenova-mapa_v02_2c86e9b0e467.xlsx",
+    "sha256": "2c86e9b0e4673f72c5861b0191d62d2eed7aaa1536b11e5a4976f4a66e4a9cec",
+    "bytes": 1920544,
+    "retrieved_at_utc": "2026-12-06T16:19:42.668864+00:00",
+    "final_url": "https://mf.gov.cz/assets/attachments/2025-11-15_Cenova-mapa_v02.xlsx",
+    "last_modified_header": "Tue, 01 Dec 2026 17:04:47 GMT",
+    "etag": "\"1dd81b611886fa0\"",
+    "redistribution": "unverified; local use only"
+  },
+  {
+    "source_id": "ispv_2025_MZS",
+    "url": "https://www.ispv.cz/archiv/CR_254_MZS.pdf",
+    "role": "annual 2025 MZS earnings report",
+    "status": "ok",
+    "path": "panel_work/raw/ispv_2025_MZS_fd9623823964.pdf",
+    "sha256": "fd962382396433a86c8110a627db92323c34b4f5a266afceefeff2057282a317",
+    "bytes": 1318067,
+    "retrieved_at_utc": "2026-12-06T16:19:44.066706+00:00",
+    "final_url": "https://www.ispv.cz/archiv/CR_254_MZS.pdf",
+    "last_modified_header": "Fri, 20 Mar 2026 07:06:14 GMT",
+    "etag": "\"0374a38b8dc1:0\"",
+    "redistribution": "unverified; local use only"
+  },
+  {
+    "source_id": "ispv_2025_MZS_xlsx",
+    "url": "https://www.ispv.cz/archiv/CR_254_MZS.xlsx",
+    "role": "annual 2025 MZS official machine-readable earnings workbook",
+    "status": "ok",
+    "path": "panel_work/raw/ispv_2025_MZS_xlsx_83b244c72071.xlsx",
+    "sha256": "83b244c720710ea038d02bcc7eb5dea9e9e9226b2a4c9b22c622ee2d8239f779",
+    "bytes": 516187,
+    "retrieved_at_utc": "2026-12-06T16:27:10.961818+00:00",
+    "final_url": "https://www.ispv.cz/archiv/CR_254_MZS.xlsx",
+    "last_modified_header": "Thu, 12 Mar 2026 13:13:08 GMT",
+    "etag": "\"0a14f821b2dc1:0\"",
+    "redistribution": "unverified; local use only"
+  }
+]

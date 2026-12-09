@@ -1,0 +1,9 @@
+{
+  "manuscript_intervals": 104,
+  "annual_rows": 468,
+  "all_matched": true,
+  "canonical_anchor_rows": 13,
+  "manuscript_edited": false,
+  "sex_specific_frontiers": "deferred: source/quantile/weight validation unresolved",
+  "strict_gate_open": false
+}

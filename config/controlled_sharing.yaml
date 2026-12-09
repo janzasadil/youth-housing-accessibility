@@ -1,0 +1,7 @@
+S60:
+  name: Equal-area sharing
+  size_class: 3
+  area_m2: 60
+  occupants: 2
+  extras_per_person: 0
+interpretation: 'Arithmetic class-3 price scaling; no claim of local supply or quality equivalence. Original S (S75 in displays) remains baseline.'

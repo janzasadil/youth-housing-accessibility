@@ -1,0 +1,44 @@
+analysis_id: conditional-reconstruction-simulation-v1
+seed: 20261207
+historical_years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+probabilities: [0.10, 0.25, 0.50, 0.75, 0.90]
+primary_thresholds: [0.30, 0.40]
+sensitivity_percent: [20, 60]
+tail_primary: [1.0, 2.0]
+tail_sensitivities: [[0.5, 1.0], [2.0, 4.0]]
+compatibility_probability_tolerance: 1.0e-8
+inclusion_probability_tolerance: 1.0e-9
+gb2:
+  a_bounds: [0.15, 15.0]
+  p_q_bounds: [0.08, 60.0]
+  log_b_radius: 4.0
+  starts: [[1.0, 1.0, 1.0], [2.0, 2.0, 2.0], [0.6, 5.0, 5.0], [3.0, 0.5, 0.5], [1.5, 2.0, 5.0], [1.5, 5.0, 2.0], [0.4, 20.0, 20.0], [5.0, 0.5, 2.0]]
+  max_nfev: 1200
+joint_maxiter: 450
+joint_starts: 3
+simulation:
+  payroll_year: 2025
+  quantile_rounding_half_width: 0.5
+  gross_alone_grid: [28000, 36000, 44000, 56000, 72000, 100000]
+  proportional_saving_grid: [-0.10, 0.0, 0.10, 0.20, 0.30, 0.40]
+  shape_anchor_areas: [35.0, 70.0]
+  arrangements: {A: [30, 1, 1], S60: [60, 3, 2], S75: [75, 3, 2]}
+  shapes_reference_unit_rents: [[300, 225], [400, 300]]
+  additional_quantile_schemes:
+    five: [0.1, 0.25, 0.5, 0.75, 0.9]
+    five_plus_tails: [0.05, 0.1, 0.25, 0.5, 0.75, 0.9, 0.95]
+    five_plus_interiors: [0.1, 0.2, 0.25, 0.4, 0.5, 0.6, 0.75, 0.8, 0.9]
+    deciles: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+  distributions:
+    - {id: ln_moderate, family: lognormal, parameters: [40000, 0.30]}
+    - {id: ln_dispersed, family: lognormal, parameters: [44000, 0.45]}
+    - {id: gamma_8, family: gamma, parameters: [8, 5500]}
+    - {id: gamma_12, family: gamma, parameters: [12, 3750]}
+    - {id: gb2_symmetric, family: gb2, parameters: [2.5, 40000, 4, 4]}
+    - {id: gb2_asymmetric, family: gb2, parameters: [1.8, 40000, 5, 3]}
+    - {id: subgroup_mix_1, family: subgroup_lognormal_mixture, weights: [0.60, 0.40], parameters: [[46000, 0.28], [36000, 0.25]]}
+    - {id: subgroup_mix_2, family: subgroup_lognormal_mixture, weights: [0.55, 0.45], parameters: [[50000, 0.32], [38000, 0.27]]}
+    - {id: heavy_lomax_1, family: shifted_lomax, parameters: [22000, 16000, 2.0]}
+    - {id: heavy_lomax_2, family: shifted_lomax, parameters: [22500, 12000, 1.8]}
+    - {id: concentrated_1, family: concentrated_lognormal_mixture, weights: [0.25, 0.55, 0.20], parameters: [[31000, 0.045], [40500, 0.055], [65000, 0.16]]}
+    - {id: concentrated_2, family: concentrated_lognormal_mixture, weights: [0.30, 0.50, 0.20], parameters: [[33000, 0.07], [43000, 0.04], [70000, 0.18]]}

@@ -1,0 +1,15 @@
+candidate_years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+primary_quarter_proposed: 3
+vintage_cohort: MF_archive_retrieved_2026-12-06_unclassified_revision
+primary_sample: null
+retain_samples: [changing_matched, balanced_matched]
+historical_analysis_gate: closed
+gate_reason: MF backcast/revision comparability and annual ISPV source-quantile compatibility remain unresolved.
+rounding_assumption_gross_czk: 0.5
+baseline_2025_rounding_eps_net_czk: 1.0
+profile: annualized constant monthly gross, standard taxpayer credit, ordinary non-pensioner employee, domestic insurance
+manual_source_metadata:
+  ispv_2020_MZS: {report_results_date: '23.3.2022', locator: 'PDF cover, page 1', verification: visually inspected; broken PDF ToUnicode mapping}
+  ispv_2020_PLS: {report_results_date: '23.3.2022', locator: 'PDF cover, page 1', verification: visually inspected; broken PDF ToUnicode mapping}
+  ispv_2021_MZS: {report_results_date: '22.3.2023', locator: 'PDF cover, page 1', verification: visually inspected; broken PDF ToUnicode mapping}
+  ispv_2021_PLS: {report_results_date: '22.3.2023', locator: 'PDF cover, page 1', verification: visually inspected; broken PDF ToUnicode mapping}

@@ -1,0 +1,105 @@
+﻿city,tau_exact,target_pp,scope,exact_knots_saving,tolerance1_saving,difference_czk,attainability_changes,exact_knots_preferred,scope_note
+Praha,3/10,5.0,fixed_reference,2641.5,2641.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Praha,3/10,5.0,linked_baseline_interval,4691.5,4691.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Praha,3/10,10.0,fixed_reference,2641.5,2641.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Praha,3/10,10.0,linked_baseline_interval,4691.5,4691.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Praha,2/5,5.0,fixed_reference,3970.0,3970.4,0.4,False,False,same displayed centers; tolerance diagnostic only
+Praha,2/5,5.0,linked_baseline_interval,4548.0,4548.8,0.8,False,False,same displayed centers; tolerance diagnostic only
+Praha,2/5,10.0,fixed_reference,3970.0,3970.4,0.4,False,False,same displayed centers; tolerance diagnostic only
+Praha,2/5,10.0,linked_baseline_interval,4548.0,4548.8,0.8,False,False,same displayed centers; tolerance diagnostic only
+Brno,3/10,5.0,fixed_reference,2752.5,2752.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Brno,3/10,5.0,linked_baseline_interval,4113.3,4113.9,0.6,False,False,same displayed centers; tolerance diagnostic only
+Brno,3/10,10.0,fixed_reference,2752.5,2752.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Brno,3/10,10.0,linked_baseline_interval,4113.3,4113.9,0.6,False,False,same displayed centers; tolerance diagnostic only
+Brno,2/5,5.0,fixed_reference,2260.0,2260.4,0.4,False,False,same displayed centers; tolerance diagnostic only
+Brno,2/5,5.0,linked_baseline_interval,4025.0,4025.4,0.4,False,False,same displayed centers; tolerance diagnostic only
+Brno,2/5,10.0,fixed_reference,2260.0,2260.4,0.4,False,False,same displayed centers; tolerance diagnostic only
+Brno,2/5,10.0,linked_baseline_interval,4025.0,4025.4,0.4,False,False,same displayed centers; tolerance diagnostic only
+Hradec Králové,3/10,5.0,fixed_reference,2962.5,2962.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Hradec Králové,3/10,5.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Hradec Králové,3/10,10.0,fixed_reference,2962.5,2962.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Hradec Králové,3/10,10.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Hradec Králové,2/5,5.0,fixed_reference,9210.0,9210.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Hradec Králové,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Hradec Králové,2/5,10.0,fixed_reference,9210.0,9210.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Hradec Králové,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Pardubice,3/10,5.0,fixed_reference,2302.5,2302.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Pardubice,3/10,5.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Pardubice,3/10,10.0,fixed_reference,2302.5,2302.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Pardubice,3/10,10.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Pardubice,2/5,5.0,fixed_reference,8550.0,8550.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Pardubice,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Pardubice,2/5,10.0,fixed_reference,8550.0,8550.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Pardubice,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Zlín,3/10,5.0,fixed_reference,2152.5,2152.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Zlín,3/10,5.0,linked_baseline_interval,3272.5,3272.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Zlín,3/10,10.0,fixed_reference,2152.5,2152.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Zlín,3/10,10.0,linked_baseline_interval,3272.5,3272.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Zlín,2/5,5.0,fixed_reference,8400.0,8400.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Zlín,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Zlín,2/5,10.0,fixed_reference,8400.0,8400.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Zlín,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Plzeň,3/10,5.0,fixed_reference,1942.5,1942.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Plzeň,3/10,5.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Plzeň,3/10,10.0,fixed_reference,1942.5,1942.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Plzeň,3/10,10.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Plzeň,2/5,5.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Plzeň,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Plzeň,2/5,10.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Plzeň,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Jihlava,3/10,5.0,fixed_reference,1912.5,1912.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Jihlava,3/10,5.0,linked_baseline_interval,3272.5,3272.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Jihlava,3/10,10.0,fixed_reference,1912.5,1912.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Jihlava,3/10,10.0,linked_baseline_interval,3272.5,3272.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Jihlava,2/5,5.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Jihlava,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Jihlava,2/5,10.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Jihlava,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Olomouc,3/10,5.0,fixed_reference,1837.5,1837.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Olomouc,3/10,5.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Olomouc,3/10,10.0,fixed_reference,1837.5,1837.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Olomouc,3/10,10.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Olomouc,2/5,5.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Olomouc,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Olomouc,2/5,10.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Olomouc,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Liberec,3/10,5.0,fixed_reference,1702.5,1702.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Liberec,3/10,5.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Liberec,3/10,10.0,fixed_reference,1702.5,1702.8,0.3,False,False,same displayed centers; tolerance diagnostic only
+Liberec,3/10,10.0,linked_baseline_interval,3411.0,3411.6,0.6,False,False,same displayed centers; tolerance diagnostic only
+Liberec,2/5,5.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Liberec,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Liberec,2/5,10.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Liberec,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+České Budějovice,3/10,5.0,fixed_reference,7710.0,7710.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+České Budějovice,3/10,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+České Budějovice,3/10,10.0,fixed_reference,7710.0,7710.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+České Budějovice,3/10,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+České Budějovice,2/5,5.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+České Budějovice,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+České Budějovice,2/5,10.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+České Budějovice,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Karlovy Vary,3/10,5.0,fixed_reference,7020.0,7020.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Karlovy Vary,3/10,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Karlovy Vary,3/10,10.0,fixed_reference,7020.0,7020.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Karlovy Vary,3/10,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Karlovy Vary,2/5,5.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Karlovy Vary,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Karlovy Vary,2/5,10.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Karlovy Vary,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Ostrava,3/10,5.0,fixed_reference,6690.0,6690.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Ostrava,3/10,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Ostrava,3/10,10.0,fixed_reference,6690.0,6690.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Ostrava,3/10,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Ostrava,2/5,5.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Ostrava,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Ostrava,2/5,10.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Ostrava,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Ústí nad Labem,3/10,5.0,fixed_reference,6300.0,6300.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Ústí nad Labem,3/10,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Ústí nad Labem,3/10,10.0,fixed_reference,6300.0,6300.0,0.0,False,False,same displayed centers; tolerance diagnostic only
+Ústí nad Labem,3/10,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Ústí nad Labem,2/5,5.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Ústí nad Labem,2/5,5.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
+Ústí nad Labem,2/5,10.0,fixed_reference,,,,False,False,same displayed centers; tolerance diagnostic only
+Ústí nad Labem,2/5,10.0,linked_baseline_interval,,,,False,False,same displayed centers; tolerance diagnostic only
